@@ -13,32 +13,37 @@
 <main class="wrap">
 <section class="holo doc">
 <h1>Ace in the Void 隐私政策</h1>
-<p>生效日期：2026-10-28<br>
+<p>生效日期：2026-11-28<br>
 适用范围：手机游戏《Ace in the Void》Android 应用（包名 com.studioquokka.ace）及 iOS 应用<br>
 开发者：Studio Quokka（以下简称“开发者”）</p>
 <p><strong>摘要：游戏进度记录默认保存在您的设备上。为连接游戏服务器、处理应用内购买和展示广告，下文所述的最少量信息会提供给与开发者合作的公司（Unity、Google、Apple）。个性化广告和游戏行为分析由您自行选择，并且可以随时更改。</strong></p>
 <h2>1. 我们收集的信息及目的</h2>
-<p>开发者不会要求或读取您的姓名、电话号码、地址、精确位置、通讯录或照片。本游戏无需注册，使用由随机编号构成的匿名账户。</p>
+<p>开发者不会要求或读取您的姓名、电话号码、地址、精确位置、通讯录或照片。本游戏无需注册，使用由随机编号构成的匿名账户。如果您已登录 Google Play 游戏（Android）或 Game Center（iOS），我们会将该平台账户关联到您的游戏账户。如果您使用通过 Apple 登录（iOS），我们也会将该 Apple 账户关联到您的游戏账户。</p>
 <ul>
-<li><strong>游戏账户（匿名）</strong>：首次启动游戏时，游戏会以匿名方式登录 Unity Gaming Services 并生成随机玩家编号。此时会传送您的 IP 地址和设备信息（操作系统、设备型号、语言、应用版本）。目的：核对服务器时间、显示公告、防止不当使用，以及（在相关功能开启时）服务器存档、排行榜和邮箱。</li>
+<li><strong>游戏账户（匿名）</strong>：首次启动游戏时，游戏会以匿名方式登录 Unity Gaming Services 并生成随机玩家编号。此时会传送您的 IP 地址和设备信息（操作系统、设备型号、语言、应用版本）。目的：核对服务器时间、显示公告、防止不当使用，以及服务器存档、排行榜和邮箱。</li>
+<li><strong>平台账户关联</strong>：如果您已登录 Google Play 游戏或 Game Center，游戏会将该账户关联到您的游戏账户。此时我们会获取 Play 游戏玩家 ID 和服务器授权码，或 Game Center 团队玩家 ID 和签名值。如果您关联 Apple 账户（通过 Apple 登录），我们会获取 Apple 身份令牌。目的：使用同一游戏账户登录，并在新设备上继续游戏。</li>
 <li><strong>游戏进度记录</strong>：以加密方式保存在您的设备上。如果您使用服务器存档功能，相同的记录也会保存在游戏服务器上。目的：提供游戏，以及在更换设备时继续游戏。</li>
-<li><strong>支付信息</strong>：支付由 Google Play 或 App Store 处理，开发者不会获取银行卡号等支付方式信息。开发者会获取订单号、商品、购买时间和收据，用于确认购买的真实性、发放商品以及处理退款。</li>
+<li><strong>排行榜昵称</strong>：如果您设置昵称，昵称会发送到游戏服务器（Unity），并在排行榜中向其他用户显示。不设置昵称也可以玩游戏。目的：显示排行榜，处理对不当昵称的举报。</li>
+<li><strong>支付信息</strong>：支付由 Google Play 或 App Store 处理，开发者不会获取银行卡号等支付方式信息。开发者会获取订单号、商品、购买时间和收据，用于确认购买的真实性、发放商品以及处理退款。在 Android 上购买时，我们会通过 Google Play Integrity API 确认应用和设备是否真实可信（仅获取完整性判定结果）。目的：防止支付欺诈。</li>
 <li><strong>广告信息</strong>：为展示激励广告，您的广告 ID（Android 广告 ID；iOS IDFA，仅在您允许时）、IP 地址、设备信息以及广告浏览和点击记录会被传送给广告公司。目的：展示广告、发放广告奖励、防止广告欺诈，以及（在您同意时）个性化广告。</li>
-<li><strong>同意记录</strong>：您对广告和分析的同意选择、选择时间以及设备设置中的国家/地区会保存在您的设备上。目的：遵守并证明您的选择。</li>
-<li><strong>游戏行为分析（可选）</strong>：仅当您在设置中同意“游戏行为分析”时，我们才可能发送游戏内事件记录（关卡进度、菜单使用、游戏编号）。如果您不同意，则不会发送（默认值 = 不同意）。</li>
+<li><strong>广告与购买衡量（Android，仅限开启广告效果衡量的应用版本）</strong>：为衡量广告效果，Firebase Analytics（Google）和 Tenjin 会获取应用实例 ID、广告 ID、广告展示与广告收入、购买事件（商品、价格、币种）、设备信息和 IP 地址。Firebase Analytics 还会获取应用使用记录（首次打开、会话开始、屏幕浏览、使用时长、应用或系统更新等自动收集的事件）。此衡量遵循您的广告同意：在欧洲经济区、英国和瑞士，以您在广告同意窗口（UMP）中的选择为准；在其他地区，以您未关闭个性化广告为准。如果年龄信号或出生年份显示您未满 16 岁，则不会发送。</li>
+<li><strong>同意记录</strong>：您对广告和分析的同意选择、选择时间以及设备设置中的国家/地区会保存在您的设备上（如果您使用服务器存档功能，也会与游戏进度记录一起保存在游戏服务器上）。目的：遵守并证明您的选择。</li>
+<li><strong>年龄确认</strong>：在部分地区，部分付费商品会根据年龄加以限制。当您点击此类商品时，游戏可能会通过 Google Play Age Signals（Android）或 Declared Age Range（iOS）询问您的年龄段，该结果不会保存。如果没有信号，游戏会询问您的出生年份，并将其保存在设备上（如使用服务器存档，也会保存在服务器存档中）。您所在地区是否适用这些限制，会在您的设备上根据 SIM 卡、移动网络或设备设置中的国家代码判断。年龄段、出生年份和国家代码均不会为分析而发送。</li>
+<li><strong>游戏行为分析</strong>：为改进游戏，我们会发送游戏内事件记录（关卡进度、菜单使用、购买与广告结果、付款金额与币种、广告展示收益、游戏编号）。如果您在 [其他 → 设置 → 声音、通知 → 隐私选项] 中关闭“发送游戏数据分析”，则不会发送（默认值 = 开启，所有地区）。</li>
 <li><strong>不当使用记录</strong>：当检测到操纵排行榜、伪造支付、篡改存档、操纵速度等不当使用行为时，该事件及其时间会被记录在游戏服务器上。目的：维护公平的游戏运营。</li>
-<li><strong>咨询邮件</strong>：如果您通过 [客服咨询] 发送电子邮件，我们会获取您的电子邮件地址、咨询内容以及邮件主题中的游戏编号。目的：答复您的咨询。</li>
-<li><strong>仅保存在设备上的信息</strong>：游戏设置（声音、操作灵敏度等）和设备内的游戏日志（最多 512KB，超出后自动删除）。通知仅使用在设备内预约的本地通知，不会生成推送令牌。</li>
+<li><strong>咨询邮件</strong>：如果您通过 [其他 → 信息 → 联系客服] 发送电子邮件，我们会获取您的电子邮件地址、咨询内容以及邮件主题中的玩家 ID。目的：答复您的咨询。</li>
+<li><strong>游戏设置与通知</strong>：声音、操作灵敏度等游戏设置保存在设备上；如果您使用服务器存档功能，这些设置也会与游戏进度记录一起保存到游戏服务器。通知仅使用在设备内预约的本地通知，不会生成推送令牌。</li>
 </ul>
-<p>为防止存档文件在其他设备上被打开，设备的识别值<strong>仅在设备内</strong>用于生成加密密钥。该值不会被保存或传送。</p>
+<p>为防止存档文件在其他设备上被打开，设备的识别值<strong>仅在设备内</strong>用于生成加密密钥，该值本身不会被保存或传送。如果您使用服务器存档功能，为区分记录是从哪台设备上传的，会将由该值经单向哈希生成、无法还原的简短代码与服务器存档记录一起发送。</p>
 <h2>2. 处理依据（欧洲经济区和英国）</h2>
-<p>我们依据以下法律依据处理个人信息：为履行合同而提供游戏、支付和匿名账户；基于我们的正当利益防止不当使用、保障安全和防止广告欺诈；在您同意的前提下提供个性化广告和游戏行为分析；为履行法定义务而保存支付记录。</p>
+<p>我们依据以下法律依据处理个人信息：为履行合同而提供游戏、支付和游戏账户；基于我们的正当利益防止不当使用、保障安全、防止广告欺诈和进行游戏行为分析（改进游戏）；在您同意的前提下提供个性化广告、进行广告与购买衡量（Firebase Analytics 和 Tenjin，仅限开启广告效果衡量的应用版本）；为履行法定义务而保存支付记录。</p>
 <h2>3. 向第三方提供、委托处理及跨境传输</h2>
 <p>开发者不会出售个人信息。为运营游戏，我们会将信息委托或提供给下列公司。这些公司的服务器位于大韩民国境外（主要在美国），信息在您使用应用期间通过互联网以加密形式传输。</p>
 <ul>
-<li><strong>Unity Technologies Inc.（美国）</strong> - Unity Gaming Services（匿名登录、游戏服务器、服务器存档、远程配置）：游戏编号、玩家编号、IP 地址、设备信息、游戏进度记录、不当使用记录。保存期限：见下文第 6 条。</li>
-<li><strong>Google LLC（美国）</strong> - Google Play 结算、Google 用户消息平台（UMP，广告同意窗口）、Google Mobile Ads SDK：订单信息、广告 ID、IP 地址、设备信息、同意选择。</li>
-<li><strong>Apple Inc.（美国）</strong> - App Store 支付、App Tracking Transparency（ATT）的允许与否：订单信息、允许与否。</li>
+<li><strong>Unity Technologies Inc.（美国）</strong> - Unity Gaming Services（匿名登录、游戏服务器、服务器存档、远程配置、分析）：游戏编号、玩家编号、IP 地址、设备信息、游戏进度记录、不当使用记录、游戏内事件记录（含付款金额与币种、广告展示收益；可在设置中关闭）。保存期限：见下文第 6 条。</li>
+<li><strong>Google LLC（美国）</strong> - Google Play 结算、Google Play 游戏服务（登录）、Google Play Integrity API（防止支付欺诈）、Google Play Age Signals（由 Google 告知应用您的年龄段）、Firebase Analytics（广告与购买衡量，仅限开启广告效果衡量的应用版本）、Google 用户消息平台（UMP，广告同意窗口）、Google Mobile Ads SDK：订单信息、Play 游戏玩家 ID 和服务器授权码、应用与设备完整性判定、应用实例 ID、广告 ID、广告展示与广告收入、购买事件、应用使用记录（自动收集的事件）、IP 地址、设备信息、同意选择。</li>
+<li><strong>Apple Inc.（美国）</strong> - App Store 支付、Game Center（登录）、通过 Apple 登录（仅在您关联时）、Declared Age Range（由 Apple 告知应用您的年龄段）、App Tracking Transparency（ATT）的允许与否：订单信息、Game Center 团队玩家 ID 和签名值、Apple 身份令牌、允许与否。</li>
+<li><strong>Tenjin, Inc.（美国）</strong> - 广告效果衡量（MMP，Android，仅限开启广告效果衡量的应用版本）：广告 ID、IP 地址、设备信息、广告展示与广告收入、购买事件。</li>
 <li><strong>广告公司</strong>：见第 4 条列表。</li>
 </ul>
 <p>您可以拒绝跨境传输，但在此情况下将无法使用游戏服务器、支付和广告功能（如仅拒绝个性化广告，请参阅第 5 条）。从欧洲经济区和英国传输的信息遵循欧盟委员会标准合同条款等合法的传输机制。</p>
@@ -46,21 +51,22 @@
 <ul>
 <li>Unity LevelPlay（ironSource Mobile Ltd. - Unity 旗下公司）：广告聚合（中介）</li>
 <li>Unity Ads（Unity Technologies Inc.）：LevelPlay 默认广告网络</li>
-<li>Google AdMob 及 UMP（Google LLC）：广告同意窗口</li>
+<li>Google AdMob 及 UMP（Google LLC）：广告聚合中包含的广告网络、广告同意窗口</li>
+<li>Meta Audience Network（Meta Platforms, Inc.）：广告聚合中包含的广告网络</li>
 </ul>
 <p>如果在广告聚合中新增其他广告网络，我们会在新增<strong>之前</strong>先更新本列表。</p>
 <h2>5. 您的选择与权利</h2>
 <ul>
-<li><strong>个性化广告、拒绝出售与共享、游戏行为分析</strong>：您可以随时在游戏内 [其他 → 设置 → 声音与通知 → 隐私选择] 中开启或关闭。在欧洲经济区、英国和瑞士，在您同意之前不会展示个性化广告。</li>
+<li><strong>个性化广告、拒绝出售与共享、游戏行为分析</strong>：您可以随时在游戏内 [其他 → 设置 → 声音、通知 → 隐私选项] 中开启或关闭。在欧洲经济区、英国和瑞士，在您同意之前不会展示个性化广告。</li>
 <li><strong>广告 ID</strong>：在 Android 上，您可以在设备设置 [隐私 → 广告] 中重置或删除广告 ID。在 iOS 上，您可以在 [设置 → 隐私与安全性 → 跟踪] 中关闭允许跟踪。</li>
-<li><strong>查阅、更正、删除、停止处理、撤回同意</strong>：通过下方联系方式提出请求后，我们会及时处理。为确认是您本人，请一并发送游戏内 [其他] 中显示的游戏编号。</li>
+<li><strong>查阅、更正、删除、停止处理、撤回同意</strong>：通过下方联系方式提出请求后，我们会及时处理。为确认是您本人，请一并发送游戏内 [其他 → 信息] 中显示的Player ID（或 Support ID）。</li>
 <li><strong>欧洲经济区和英国用户</strong>：除上述权利外，您还享有数据可携带权（以机器可读格式获取数据）、反对处理的权利，以及向您居住国的个人数据保护监管机构投诉的权利。</li>
-<li><strong>美国州法律（加利福尼亚州等）</strong>：您有权了解我们收集哪些信息，有权删除和更正这些信息，并有权拒绝为定向广告而“出售或共享”个人信息（即上述 [隐私选择] 中的拒绝出售与共享）。我们不会因您行使权利而歧视您。关于通过授权代理人提出的请求和申诉程序，请通过联系方式咨询。</li>
+<li><strong>美国州法律（加利福尼亚州等）</strong>：您有权了解我们收集哪些信息，有权删除和更正这些信息，并有权拒绝为定向广告而“出售或共享”个人信息（即上述 [隐私选项] 中的拒绝出售与共享）。我们不会因您行使权利而歧视您。关于通过授权代理人提出的请求和申诉程序，请通过联系方式咨询。</li>
 </ul>
 <h2>6. 保存期限与删除</h2>
 <ul>
-<li>设备内的信息：卸载应用或在游戏内点击 [其他 → 设置 → 删除数据] 后立即删除。</li>
-<li>游戏服务器上的账户信息（玩家编号、进度记录、排行榜）：保存至您请求删除账户为止，收到请求后 30 天内删除。</li>
+<li>设备内的信息：卸载应用或在游戏内点击 [其他 → 设置 → 通用 → 删除数据] 后立即删除。</li>
+<li>游戏服务器上的账户信息（玩家编号、进度记录、排行榜）：保存至账户被删除为止。在应用内删除账户会立即删除；通过电子邮件请求删除的，收到请求后 30 天内删除。</li>
 <li>支付记录：自交易日起 5 年（大韩民国《电子商务法》）。</li>
 <li>不当使用记录：自记录之日起 1 年（反复违规和伪造支付的情况则保存至处罚结束为止）。</li>
 <li>咨询邮件：自处理完毕之日起 3 年。</li>
@@ -68,16 +74,16 @@
 </ul>
 <h2>7. 删除账户</h2>
 <ul>
-<li><strong>应用内</strong>：[其他 → 设置 → 删除数据]（两步确认）。</li>
+<li><strong>应用内</strong>：[其他 → 设置 → 声音、通知 → 隐私选项 → 删除账号]（确认后，账号和服务器上的进度会立即删除）。[其他 → 设置 → 通用 → 删除数据] 仅删除此设备上的进度，服务器上保存的进度会保留。</li>
 <li><strong>网页</strong>：即使已删除游戏，您也可以在账户删除请求页面（account-deletion）通过电子邮件提出请求。</li>
 </ul>
 <p>删除后，进度记录和已购买的道具将无法恢复。依法必须保存的支付记录将在第 6 条规定的期限届满后删除。</p>
 <h2>8. 儿童</h2>
-<p>本游戏并非面向儿童。我们不会在知情的情况下收集未满 13 周岁（在大韩民国为未满 14 周岁）儿童的个人信息。在欧洲经济区，如果您未达到居住国规定的数字同意年龄（13 至 16 岁），则在未经父母或法定监护人同意的情况下，不能同意个性化广告和游戏行为分析。如果我们得知收集了儿童的信息，将立即删除。</p>
+<p>本游戏并非面向儿童。我们不会在知情的情况下收集未满 13 周岁（在大韩民国为未满 14 周岁）儿童的个人信息。在欧洲经济区，如果您未达到居住国规定的数字同意年龄（13 至 16 岁），则在未经父母或法定监护人同意的情况下，不能同意个性化广告。如果我们得知收集了儿童的信息，将立即删除。部分付费商品会根据年龄加以限制，此时我们会按第 1 条（年龄确认）所述确认您的年龄段。</p>
 <h2>9. 安全措施</h2>
 <p>我们以下列做法为原则：加密存档文件、与服务器之间的加密连接（HTTPS）、仅收集最少量的信息，以及将服务器管理权限仅限于开发者一人。</p>
 <h2>10. 自动收集技术</h2>
-<p>本应用不使用网页 Cookie。广告和游戏服务器 SDK 会在您的设备上保存识别值（广告 ID、玩家编号）。拒绝方法与第 5 条相同。</p>
+<p>本应用不使用网页 Cookie。广告、衡量（Firebase、Tenjin，仅限开启广告效果衡量的应用版本）和游戏服务器 SDK 会在您的设备上保存识别值（广告 ID、应用实例 ID、玩家编号）。拒绝方法与第 5 条相同。</p>
 <h2>11. 政策的变更</h2>
 <p>本政策变更时，我们会在生效 7 天前（对您的权利有重大影响的变更则为 30 天前）在游戏内和本页面上公告。依法需要同意的情况下，我们会事先征得您的同意。</p>
 <h2>12. 个人信息保护负责人及联系方式</h2>
@@ -93,7 +99,7 @@
 <h2>13. 语言</h2>
 <p>本政策以韩语撰写，并以多种语言的译本提供。如果译本与韩语版本的内容不一致，以韩语版本为准。但是，如果您居住国的法律为您提供更有利的保护，则适用该法律。</p>
 </section>
-<nav class="langs"><a href="../ko/privacy.html">한국어</a><a href="../en/privacy.html">English</a><a href="../ja/privacy.html">日本語</a><a href="../zh-Hans/privacy.html" aria-current="page">简体中文</a><a href="../zh-Hant/privacy.html">繁體中文</a><a href="../de/privacy.html">Deutsch</a><a href="../fr/privacy.html">Français</a><a href="../es-419/privacy.html">Español (Latinoamérica)</a><a href="../pt-BR/privacy.html">Português (Brasil)</a><a href="../ru/privacy.html">Русский</a><a href="../id/privacy.html">Bahasa Indonesia</a><a href="../th/privacy.html">ไทย</a><a href="../tr/privacy.html">Türkçe</a><a href="../it/privacy.html">Italiano</a><a href="../ar/privacy.html">العربية</a></nav>
+<nav class="langs"><a href="../ko/privacy.html">한국어</a><a href="../en/privacy.html">English</a><a href="../ja/privacy.html">日本語</a><a href="../zh-Hans/privacy.html" aria-current="page">简体中文</a><a href="../zh-Hant/privacy.html">繁體中文</a><a href="../de/privacy.html">Deutsch</a><a href="../fr/privacy.html">Français</a><a href="../es-419/privacy.html">Español (Latinoamérica)</a><a href="../pt-BR/privacy.html">Português (Brasil)</a><a href="../ru/privacy.html">Русский</a><a href="../id/privacy.html">Bahasa Indonesia</a><a href="../th/privacy.html">ไทย</a><a href="../tr/privacy.html">Türkçe</a><a href="../it/privacy.html">Italiano</a><a href="../ar/privacy.html">العربية</a><a href="../fil/privacy.html">Filipino</a><a href="../ms/privacy.html">Bahasa Melayu</a></nav>
 </main>
 <footer class="bottom"><div class="wrap"><p><a href="../zh-Hans/privacy.html">隐私政策</a><a href="../zh-Hans/terms.html">服务条款</a><a href="../zh-Hans/probability.html">概率信息</a><a href="../zh-Hans/account-deletion.html">账户与数据删除请求</a><a href="../languages.html">其他语言</a></p><p>联系我们: <a href="mailto:studioquokka.support@gmail.com">studioquokka.support@gmail.com</a></p><p>&copy; 2026 Studio Quokka. All rights reserved.</p></div></footer>
 </body>

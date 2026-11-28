@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Patakaran sa Privacy - Ace in the Void</title>
+<link rel="icon" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="../index.html">Studio <span>Quokka</span></a><nav class="main"><a href="index.html">Ace in the Void</a><a class="lang" href="../languages.html">Ibang wika</a></nav></div></header>
+<main class="wrap">
+<section class="holo doc">
+<h1>Patakaran sa Privacy ng Ace in the Void</h1>
+<p>Petsa ng bisa: 2026-11-28<br>
+Saklaw: ang mobile game na "Ace in the Void" para sa Android (package name com.studioquokka.ace) at iOS<br>
+Developer: Studio Quokka ("kami", "ang developer")</p>
+<p><strong>Buod: ang progreso mo sa laro ay naka-save sa iyong device bilang default. Para kumonekta sa game server, iproseso ang mga in-app purchase at magpakita ng mga ad, ibinabahagi ang pinakamaliit na data na inilalarawan sa ibaba sa mga kumpanyang katrabaho namin (Unity, Google, Apple). Ikaw ang pipili kung gusto mo ng personalized ad at play analytics, at puwede mong baguhin ang pinili mo anumang oras.</strong></p>
+<h2>1. Data na kinokolekta namin at bakit</h2>
+<p>Hindi namin hinihingi o binabasa ang iyong pangalan, numero ng telepono, address, eksaktong lokasyon, contacts o mga larawan. Walang pag-sign up; gumagamit ang laro ng anonymous account na gawa sa random na numero. Kung naka-sign in ka sa Google Play Games (Android) o Game Center (iOS), ili-link ang platform account na iyon sa iyong game account. Kung gagamitin mo ang Sign in with Apple (iOS), ili-link din ang Apple account na iyon sa iyong game account.</p>
+<ul>
+<li><strong>Game account (anonymous)</strong>: sa unang pagbukas, anonymous na nagsa-sign in ang laro sa Unity Gaming Services at gumagawa ng random na player ID. Ipinapadala sa oras na iyon ang iyong IP address at impormasyon ng device (operating system, modelo ng device, wika, bersyon ng app). Layunin: pagsuri ng oras ng server, pagpapakita ng mga anunsyo, pagpigil sa pang-aabuso at server save, leaderboard at mailbox.</li>
+<li><strong>Pag-link ng platform account</strong>: kung naka-sign in ka sa Google Play Games o Game Center, ili-link ng laro ang account na iyon sa iyong game account. Natatanggap namin ang Play Games player ID at isang server authentication code, o ang Game Center team player ID at mga signature value. Kung ili-link mo ang Apple account (Sign in with Apple), natatanggap namin ang isang Apple identity token. Layunin: pag-sign in sa parehong game account at pagpapatuloy sa bagong device.</li>
+<li><strong>Progreso sa laro</strong>: naka-save nang naka-encrypt sa iyong device. Kung gumagamit ka ng server save, naka-save din ang parehong record sa game server. Layunin: pagbibigay ng laro at pagpapatuloy mo sa bagong device.</li>
+<li><strong>Nickname sa leaderboard</strong>: kung maglalagay ka ng nickname, ipinapadala ito sa game server (Unity) at ipinapakita sa ibang manlalaro sa mga leaderboard. Puwede kang maglaro nang walang nickname. Layunin: pagpapakita ng mga leaderboard at pag-aasikaso ng mga ulat tungkol sa hindi angkop na nickname.</li>
+<li><strong>Data ng pagbabayad</strong>: ang mga bayad ay pinoproseso ng Google Play o ng App Store; hindi namin kailanman natatanggap ang numero ng iyong card o iba pang detalye ng paraan ng pagbabayad. Natatanggap namin ang order number, produkto, oras ng pagbili at resibo para masuri na tunay ang pagbili, maibigay ang item at maasikaso ang mga refund. Sa Android, kapag bumili ka, sinusuri ng Google Play Integrity API na tunay ang app at ang device (integrity verdict lamang) para maiwasan ang mapanlinlang na bayad.</li>
+<li><strong>Data ng advertising</strong>: para magpakita ng mga rewarded ad, ipinapadala sa mga ad company ang iyong advertising ID (Android advertising ID; iOS IDFA kung papayagan mo lamang), IP address, impormasyon ng device at mga record ng ad na tiningnan at pinindot mo. Layunin: pagpapakita ng mga ad, pagbibigay ng ad reward, pagpigil sa ad fraud at (kung papayag ka) personalized ad.</li>
+<li><strong>Pagsukat ng ad at pagbili (Android, sa mga bersyon lang ng app na naka-on ang pagsukat ng performance ng ad)</strong>: para masukat ang performance ng ad, natatanggap ng Firebase Analytics (Google) at Tenjin ang app instance ID, advertising ID, ad impression at ad revenue, mga purchase event (produkto, presyo, currency), impormasyon ng device at IP address. Natatanggap din ng Firebase Analytics ang mga record ng paggamit ng app (mga awtomatikong nakokolektang event gaya ng unang pagbukas, pagsisimula ng session, pagtingin sa screen, oras ng paggamit at update ng app o OS). Sumusunod ito sa iyong pahintulot sa ad: sa EEA, UK at Switzerland, ang pinili mo sa consent form (UMP); sa ibang lugar, maliban kung i-off mo ang personalized ad. Walang ipinapadala kung ipinapakita ng age signal o ng iyong taon ng kapanganakan na wala ka pang 16 taong gulang.</li>
+<li><strong>Mga record ng pahintulot</strong>: ang mga pinili mo tungkol sa ad at analytics, ang oras na pinili mo ang mga ito at ang bansang naka-set sa iyong device ay naka-save sa iyong device (at, kung gumagamit ka ng server save, sa game server kasama ng progreso mo sa laro). Layunin: pagsunod at pagpapatunay sa mga pinili mo.</li>
+<li><strong>Pagsuri ng edad</strong>: may ilang bayad na item na limitado ayon sa edad sa ilang rehiyon. Kapag pinindot mo ang ganitong item, puwedeng tanungin ng laro ang Google Play Age Signals (Android) o Declared Age Range (iOS) tungkol sa iyong age range; hindi naka-save ang resultang ito. Kung walang signal, hihingin ng laro ang iyong taon ng kapanganakan, na naka-save sa iyong device (at sa iyong server save kung gumagamit ka ng server save). Kung umiiral ang mga limitasyong ito sa iyong rehiyon ay pinapasya sa iyong device mula sa country code sa iyong SIM card, mobile network o mga setting ng device. Hindi ipinapadala para sa analytics ang age range, taon ng kapanganakan at country code.</li>
+<li><strong>Play analytics</strong>: para mapahusay ang laro, nagpapadala kami ng mga record ng event sa laro (progreso sa stage, paggamit ng menu, resulta ng pagbili at ad, halaga at currency ng bayad, kita mula sa ad impression, game ID). Kung io-off mo ang "Ipadala ang play analytics" sa [Iba pa → Mga Setting → Tunog · Alert → Privacy choices], walang ipapadala (default = naka-on, sa lahat ng rehiyon).</li>
+<li><strong>Mga record ng pang-aabuso</strong>: kapag may natuklasang pang-aabuso gaya ng pagmamanipula ng leaderboard, pekeng bayad, pagbabago ng save o speed hack, itinatala sa game server ang pangyayari at ang oras nito. Layunin: pagpapanatiling patas ng laro.</li>
+<li><strong>Email sa suporta</strong>: kung magpapadala ka sa amin ng email sa [Iba pa → Info → Suporta], natatanggap namin ang iyong email address, ang iyong mensahe at ang ID ng Manlalaro sa subject line. Layunin: pagsagot sa iyo.</li>
+<li><strong>Mga setting ng laro at notification</strong>: ang mga setting ng laro gaya ng tunog at sensitivity ng kontrol ay naka-save sa iyong device; kung gumagamit ka ng server save, naka-save din ang mga ito sa game server kasama ng iyong progreso sa laro. Ang mga notification ay naka-iskedyul sa device lamang; walang ginagawang push token.</li>
+</ul>
+<p>Para hindi mabuksan ang save file sa ibang device, gumagamit ng device identifier <strong>sa device lamang</strong> para gawin ang encryption key; hindi kailanman sine-save o ipinapadala ang identifier mismo. Kung gumagamit ka ng server save, ipinapadala kasama ng iyong server save ang isang maikling code na ginawa mula rito gamit ang one-way hash (hindi na ito maibabalik sa identifier) para malaman kung aling device ang nag-upload nito.</p>
+<h2>2. Mga legal na batayan (EEA at UK)</h2>
+<p>Pinoproseso namin ang personal data batay sa mga sumusunod na legal na batayan: ang pagbibigay ng laro, mga bayad at iyong game account para tuparin ang aming kontrata sa iyo; ang pagpigil sa pang-aabuso, seguridad, pagpigil sa ad fraud at play analytics (pagpapahusay ng laro) para sa aming lehitimong interes; ang personalized ad at pagsukat ng ad at pagbili (Firebase Analytics at Tenjin, sa mga bersyon lang ng app na naka-on ang pagsukat ng performance ng ad) nang may pahintulot mo; at ang pag-iingat ng mga record ng pagbabayad para sumunod sa mga legal na obligasyon.</p>
+<h2>3. Pagbabahagi, mga processor at paglipat sa ibang bansa</h2>
+<p>Hindi namin ibinebenta ang iyong personal data. Para mapatakbo ang laro, ipinagkakatiwala o ibinabahagi namin ang data sa mga kumpanya sa ibaba. Ang kanilang mga server ay nasa labas ng Republic of Korea (karamihan sa United States), at ipinapadala ang data sa internet nang naka-encrypt habang ginagamit mo ang app.</p>
+<ul>
+<li><strong>Unity Technologies Inc. (USA)</strong> - Unity Gaming Services (anonymous sign-in, game server, server save, remote config, analytics): game ID, player ID, IP address, impormasyon ng device, progreso sa laro, mga record ng pang-aabuso, mga record ng event sa laro (kasama ang halaga at currency ng bayad at kita mula sa ad impression; puwedeng i-off sa mga setting). Tagal ng pag-iingat: seksyon 6.</li>
+<li><strong>Google LLC (USA)</strong> - Google Play billing, Google Play Games Services (sign-in), Google Play Integrity API (pagpigil sa mapanlinlang na bayad), Google Play Age Signals (sinasabi ng Google sa app ang iyong age range), Firebase Analytics (pagsukat ng ad at pagbili, sa mga bersyon lang ng app na naka-on ang pagsukat ng performance ng ad), Google User Messaging Platform (UMP, ang consent form para sa ad), Google Mobile Ads SDK: data ng order, Play Games player ID at server authentication code, integrity verdict ng app at device, app instance ID, advertising ID, ad impression at ad revenue, mga purchase event, mga record ng paggamit ng app (mga awtomatikong nakokolektang event), IP address, impormasyon ng device, mga pinili tungkol sa pahintulot.</li>
+<li><strong>Apple Inc. (USA)</strong> - mga bayad sa App Store, Game Center (sign-in), Sign in with Apple (kung ili-link mo lamang), Declared Age Range (sinasabi ng Apple sa app ang iyong age range) at ang pinili sa App Tracking Transparency (ATT): data ng order, Game Center team player ID at mga signature value, Apple identity token, ang pinili mo sa ATT.</li>
+<li><strong>Tenjin, Inc. (USA)</strong> - pagsukat ng performance ng ad (MMP, Android, sa mga bersyon lang ng app na naka-on ang pagsukat ng performance ng ad): advertising ID, IP address, impormasyon ng device, ad impression at ad revenue, mga purchase event.</li>
+<li><strong>Mga ad company</strong>: ang listahan sa seksyon 4.</li>
+</ul>
+<p>Puwede mong tanggihan ang paglipat sa ibang bansa, pero hindi mo na magagamit ang game server, pagbabayad at mga feature ng ad (para personalized ad lang ang tanggihan, tingnan ang seksyon 5). Ang paglipat mula sa EEA at UK ay nakabatay sa mga legal na mekanismo gaya ng Standard Contractual Clauses ng European Commission.</p>
+<h2>4. Mga advertising partner</h2>
+<ul>
+<li>Unity LevelPlay (ironSource Mobile Ltd. - isang Unity company): ad mediation</li>
+<li>Unity Ads (Unity Technologies Inc.): default na ad network ng LevelPlay</li>
+<li>Google AdMob at UMP (Google LLC): ad network sa mediation, consent form para sa ad</li>
+<li>Meta Audience Network (Meta Platforms, Inc.): ad network sa mediation</li>
+</ul>
+<p>Kung magdadagdag kami ng ibang ad network sa mediation, ia-update namin ang listahang ito <strong>bago</strong> ito idagdag.</p>
+<h2>5. Ang iyong mga pinili at karapatan</h2>
+<ul>
+<li><strong>Personalized ad, pag-opt out sa pagbebenta at pagbabahagi, play analytics</strong>: i-on o i-off ang mga ito anumang oras sa laro sa [Iba pa → Mga Setting → Tunog · Alert → Privacy choices]. Sa EEA, UK at Switzerland, hindi ipinapakita ang personalized ad hangga't hindi ka pumapayag.</li>
+<li><strong>Advertising ID</strong>: sa Android, puwede mong i-reset o burahin ang iyong advertising ID sa mga setting ng device [Privacy → Ads]. Sa iOS, puwede mong i-off ang tracking sa [Settings → Privacy &amp; Security → Tracking].</li>
+<li><strong>Pag-access, pagwawasto, pagbura, paglilimita sa pagproseso, pagbawi ng pahintulot</strong>: makipag-ugnayan sa amin sa address sa ibaba at kikilos kami agad. Para makumpirma na ikaw iyon, pakisama ang ID ng Manlalaro (o ID para sa Suporta) na makikita sa laro sa [Iba pa → Info].</li>
+<li><strong>Mga user sa EEA at UK</strong>: bukod sa mga karapatan sa itaas, may karapatan ka sa data portability (pagtanggap ng iyong data sa format na nababasa ng makina), karapatang tumutol sa pagproseso at karapatang magreklamo sa data protection authority ng bansang tinitirhan mo.</li>
+<li><strong>Mga batas ng estado sa US (California at iba pa)</strong>: may karapatan kang malaman kung anong data ang kinokolekta namin, karapatang burahin at iwasto ito, at karapatang mag-opt out sa "pagbebenta o pagbabahagi" ng personal data para sa targeted advertising (ang opt-out sa pagbebenta at pagbabahagi sa [Privacy choices] sa itaas). Hindi ka namin didiskriminahin dahil ginamit mo ang iyong mga karapatan. Para sa mga kahilingan sa pamamagitan ng awtorisadong ahente at para sa mga apela, makipag-ugnayan sa amin.</li>
+</ul>
+<h2>6. Tagal ng pag-iingat at pagbura</h2>
+<ul>
+<li>Data sa iyong device: agad na binubura kapag in-uninstall mo ang app o pinindot ang [Iba pa → Mga Setting → Pangkalahatan → Burahin ang data] sa laro.</li>
+<li>Data ng account sa game server (player ID, progreso, leaderboard): iniingatan hanggang mabura ang iyong account. Kapag binura mo ang account sa app, binubura agad ang mga ito; kapag humiling ka ng pagbura sa email, binubura ang mga ito sa loob ng 30 araw mula sa kahilingan.</li>
+<li>Mga record ng pagbabayad: 5 taon mula sa petsa ng transaksyon (Korean E-Commerce Act).</li>
+<li>Mga record ng pang-aabuso: 1 taon mula sa petsa ng pagtatala (paulit-ulit na pang-aabuso at pekeng bayad: hanggang matapos ang parusa).</li>
+<li>Mga email sa suporta: 3 taon pagkatapos maisara ang inquiry.</li>
+<li>Ang data na hiwalay na iniingatan ng mga ad company, Google, Apple at Unity ay sumusunod sa sariling patakaran ng bawat kumpanya.</li>
+</ul>
+<h2>7. Pagbura ng account</h2>
+<ul>
+<li><strong>Sa app</strong>: [Iba pa → Mga Setting → Tunog · Alert → Privacy choices → Burahin ang account] (kapag kinumpirma mo, binubura agad ang iyong account at progreso sa server). Ang [Iba pa → Mga Setting → Pangkalahatan → Burahin ang data] ay binubura lamang ang progreso sa device na ito; nananatili ang iyong server save.</li>
+<li><strong>Sa web</strong>: kahit na-uninstall mo na ang laro, puwede kang humiling ng pagbura sa pamamagitan ng email sa page ng kahilingang burahin ang account (account-deletion).</li>
+</ul>
+<p>Pagkatapos ng pagbura, hindi na maibabalik ang iyong progreso at mga biniling item. Ang mga record ng pagbabayad na kailangan naming iingatan ayon sa batas ay binubura pagkatapos ng panahong nakasaad sa seksyon 6.</p>
+<h2>8. Mga bata</h2>
+<p>Hindi para sa mga bata ang larong ito. Hindi namin sinasadyang kolektahin ang personal data ng mga batang wala pang 13 taong gulang (wala pang 14 sa Republic of Korea). Sa EEA, kung wala ka pa sa edad ng digital consent sa iyong bansa (13 hanggang 16), hindi ka puwedeng pumayag sa personalized ad nang walang pahintulot ng magulang o legal na tagapag-alaga. Kung malaman naming nakolekta ang data ng isang bata, agad namin itong buburahin. May ilang bayad na item na limitado ayon sa edad; para sa mga ito, sinusuri ng laro ang iyong age range gaya ng inilalarawan sa seksyon 1 (Pagsuri ng edad).</p>
+<h2>9. Seguridad</h2>
+<p>Ang aming mga prinsipyo: naka-encrypt na save file, naka-encrypt na koneksyon sa server (HTTPS), pagkolekta lamang ng pinakamaliit na data, at paglilimita ng access sa pamamahala ng server sa developer lamang.</p>
+<h2>10. Mga teknolohiya ng awtomatikong pagkolekta</h2>
+<p>Hindi gumagamit ang app ng web cookie. Ang mga SDK para sa ad, pagsukat (Firebase, Tenjin, sa mga bersyon lang ng app na naka-on ang pagsukat ng performance ng ad) at game server ay nagse-save ng mga identifier sa iyong device (advertising ID, app instance ID, player ID). Puwede mong tanggihan ang mga ito gaya ng inilalarawan sa seksyon 5.</p>
+<h2>11. Mga pagbabago sa patakarang ito</h2>
+<p>Kapag binago namin ang patakarang ito, iaanunsyo namin ito sa laro at sa page na ito 7 araw bago magkabisa ang pagbabago (30 araw para sa mga pagbabagong malaki ang epekto sa iyong mga karapatan). Kung kailangan ng pahintulot ayon sa batas, hihingin muna namin ito.</p>
+<h2>12. Privacy Officer at pakikipag-ugnayan</h2>
+<ul>
+<li>Privacy officer: Studio Quokka</li>
+<li>Email: studioquokka.support@gmail.com</li>
+</ul>
+<p>Puwede ka ring makipag-ugnayan sa mga sumusunod na awtoridad sa Korea para sa payo o pag-uulat ng paglabag sa privacy.</p>
+<ul>
+<li>Personal Information Infringement Report Center (Korea Internet &amp; Security Agency): privacy.kisa.or.kr, telepono 118</li>
+<li>Personal Information Dispute Mediation Committee: www.kopico.go.kr, +82 1833-6972</li>
+</ul>
+<h2>13. Wika</h2>
+<p>Isinulat ang patakarang ito sa Korean at ibinibigay sa ilang isinaling wika. Kung may pagkakaiba ang isang salin sa bersyong Korean, ang bersyong Korean ang masusunod. Gayunman, kung mas malakas na proteksyon ang ibinibigay sa iyo ng batas ng bansang tinitirhan mo, ang batas na iyon ang iiral.</p>
+</section>
+<nav class="langs"><a href="../ko/privacy.html">한국어</a><a href="../en/privacy.html">English</a><a href="../ja/privacy.html">日本語</a><a href="../zh-Hans/privacy.html">简体中文</a><a href="../zh-Hant/privacy.html">繁體中文</a><a href="../de/privacy.html">Deutsch</a><a href="../fr/privacy.html">Français</a><a href="../es-419/privacy.html">Español (Latinoamérica)</a><a href="../pt-BR/privacy.html">Português (Brasil)</a><a href="../ru/privacy.html">Русский</a><a href="../id/privacy.html">Bahasa Indonesia</a><a href="../th/privacy.html">ไทย</a><a href="../tr/privacy.html">Türkçe</a><a href="../it/privacy.html">Italiano</a><a href="../ar/privacy.html">العربية</a><a href="../fil/privacy.html" aria-current="page">Filipino</a><a href="../ms/privacy.html">Bahasa Melayu</a></nav>
+</main>
+<footer class="bottom"><div class="wrap"><p><a href="../fil/privacy.html">Patakaran sa Privacy</a><a href="../fil/terms.html">Mga Tuntunin ng Serbisyo</a><a href="../fil/probability.html">Impormasyon ng Probability</a><a href="../fil/account-deletion.html">Kahilingang Burahin ang Account at Data</a><a href="../languages.html">Ibang wika</a></p><p>Makipag-ugnayan: <a href="mailto:studioquokka.support@gmail.com">studioquokka.support@gmail.com</a></p><p>&copy; 2026 Studio Quokka. All rights reserved.</p></div></footer>
+</body>
+</html>
