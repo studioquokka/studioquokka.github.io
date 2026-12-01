@@ -1,0 +1,189 @@
+{
+ "v": 1,
+ "items": [
+  {
+   "id": "softlaunch_2026",
+   "kind": "notice",
+   "date": "2026-12-02",
+   "start": "",
+   "end": "",
+   "img": "",
+   "link": "",
+   "pin": true,
+   "tr": [
+    {
+     "lang": "ko",
+     "title": "소프트 런칭 기간 안내",
+     "body": "찾아 주셔서 진심으로 감사합니다.\n지금은 일부 국가에서 먼저 서비스하는 소프트 런칭 기간입니다.\n빠른 시일 안에 정식 오픈과 함께 공식 디스코드를 열 예정입니다.\n더 좋은 모습으로 찾아뵙겠습니다!"
+    },
+    {
+     "lang": "en",
+     "title": "Soft Launch Notice",
+     "body": "Thank you so much for playing!\nWe're currently in our soft launch period, available in select regions first.\nThe full launch and our official Discord server are coming soon.\nWe'll keep working hard to make the game even better!"
+    },
+    {
+     "lang": "ja",
+     "title": "ソフトローンチ期間のお知らせ",
+     "body": "ご利用いただき、誠にありがとうございます。\n現在は一部の地域で先行配信しているソフトローンチ期間です。\n近日中に正式オープンとあわせて、公式Discordを開設する予定です。\nより良いゲームをお届けできるよう努めてまいります！"
+    },
+    {
+     "lang": "zh-Hans",
+     "title": "软启动期间公告",
+     "body": "衷心感谢您的支持。\n目前正处于部分地区先行上线的软启动期间。\n我们将尽快正式上线，并同时开放官方 Discord。\n我们会继续努力，为您带来更好的游戏体验！"
+    },
+    {
+     "lang": "zh-Hant",
+     "title": "軟啟動期間公告",
+     "body": "衷心感謝您的支持。\n目前正處於部分地區搶先上線的軟啟動期間。\n我們將盡快正式上線，並同時開放官方 Discord。\n我們會持續努力，為您帶來更好的遊戲體驗！"
+    },
+    {
+     "lang": "de",
+     "title": "Hinweis zum Soft Launch",
+     "body": "Vielen Dank, dass du dabei bist!\nDerzeit läuft unser Soft Launch – das Spiel ist zunächst nur in ausgewählten Regionen verfügbar.\nDer offizielle Start und unser offizieller Discord-Server folgen in Kürze.\nWir arbeiten weiter daran, das Spiel noch besser zu machen!"
+    },
+    {
+     "lang": "fr",
+     "title": "Lancement progressif en cours",
+     "body": "Merci du fond du cœur d'être avec nous !\nNous sommes actuellement en période de lancement progressif : le jeu est d'abord disponible dans certaines régions.\nLe lancement officiel et notre serveur Discord officiel arriveront très bientôt.\nNous continuons de travailler pour vous offrir un jeu encore meilleur !"
+    },
+    {
+     "lang": "es-419",
+     "title": "Aviso: periodo de lanzamiento anticipado",
+     "body": "¡Muchas gracias por jugar!\nActualmente estamos en el periodo de lanzamiento anticipado, disponible primero en algunas regiones.\nMuy pronto llegarán el lanzamiento oficial y nuestro servidor oficial de Discord.\n¡Seguimos trabajando para que el juego sea aún mejor!"
+    },
+    {
+     "lang": "pt-BR",
+     "title": "Aviso: período de lançamento antecipado",
+     "body": "Muito obrigado por jogar!\nNo momento, estamos no período de lançamento antecipado, disponível primeiro em algumas regiões.\nEm breve teremos o lançamento oficial e a abertura do nosso servidor oficial no Discord.\nSeguimos trabalhando para deixar o jogo ainda melhor!"
+    },
+    {
+     "lang": "ru",
+     "title": "Мягкий запуск игры",
+     "body": "Большое спасибо, что играете с нами!\nСейчас идёт период мягкого запуска — игра пока доступна только в некоторых регионах.\nСовсем скоро состоится официальный запуск и откроется наш официальный сервер Discord.\nМы продолжаем работать, чтобы сделать игру ещё лучше!"
+    },
+    {
+     "lang": "id",
+     "title": "Info Masa Soft Launch",
+     "body": "Terima kasih banyak telah bermain!\nSaat ini kami sedang dalam masa soft launch, yang tersedia lebih dulu di beberapa wilayah.\nPeluncuran resmi dan server Discord resmi kami akan segera hadir.\nKami akan terus berusaha membuat game ini jadi lebih baik!"
+    },
+    {
+     "lang": "th",
+     "title": "แจ้งช่วงซอฟต์ลอนช์",
+     "body": "ขอบคุณเป็นอย่างยิ่งที่ร่วมเล่นกับเรา!\nขณะนี้อยู่ในช่วงซอฟต์ลอนช์ ซึ่งเปิดให้บริการในบางภูมิภาคก่อน\nเราจะเปิดตัวอย่างเป็นทางการพร้อมเปิดเซิร์ฟเวอร์ Discord อย่างเป็นทางการในเร็ว ๆ นี้\nเราจะพัฒนาเกมให้ดียิ่งขึ้นต่อไป!"
+    },
+    {
+     "lang": "tr",
+     "title": "Sınırlı Lansman Dönemi Hakkında",
+     "body": "Oyunumuzu oynadığınız için çok teşekkür ederiz!\nŞu anda oyunun önce bazı bölgelerde yayınlandığı sınırlı lansman dönemindeyiz.\nResmi lansman ve resmi Discord sunucumuz çok yakında açılacak.\nOyunu daha da iyi hale getirmek için çalışmaya devam ediyoruz!"
+    },
+    {
+     "lang": "it",
+     "title": "Avviso: periodo di lancio anticipato",
+     "body": "Grazie di cuore per giocare con noi!\nAl momento siamo nel periodo di lancio anticipato: il gioco è disponibile prima in alcune regioni.\nIl lancio ufficiale e il nostro server Discord ufficiale arriveranno a breve.\nContinuiamo a lavorare per rendere il gioco ancora migliore!"
+    },
+    {
+     "lang": "ar",
+     "title": "إشعار فترة الإطلاق التجريبي",
+     "body": "شكرًا جزيلًا لانضمامك إلينا!\nنحن الآن في فترة الإطلاق التجريبي، واللعبة متاحة أولًا في بعض المناطق.\nسيتم الإطلاق الرسمي وافتتاح خادم Discord الرسمي قريبًا.\nسنواصل العمل لجعل اللعبة أفضل!"
+    },
+    {
+     "lang": "fil",
+     "title": "Paalala: Soft Launch Period",
+     "body": "Maraming salamat sa paglalaro!\nKasalukuyan kaming nasa soft launch period, kung saan mauunang makapaglaro ang ilang rehiyon.\nMalapit na ang opisyal na launch at ang pagbubukas ng aming opisyal na Discord server.\nPatuloy naming pagagandahin pa ang laro!"
+    },
+    {
+     "lang": "ms",
+     "title": "Makluman Tempoh Pelancaran Awal",
+     "body": "Terima kasih banyak kerana bermain!\nKini kami berada dalam tempoh pelancaran awal, yang tersedia lebih dahulu di beberapa wilayah.\nPelancaran rasmi dan pelayan Discord rasmi kami akan dibuka tidak lama lagi.\nKami akan terus berusaha menjadikan permainan ini lebih baik!"
+    }
+   ]
+  },
+  {
+   "id": "open_2026",
+   "kind": "notice",
+   "date": "2026-11-30",
+   "start": "",
+   "end": "2026-12-24T09:00:00+09:00",
+   "img": "img/open_2026.jpg",
+   "link": "",
+   "pin": true,
+   "tr": [
+    {
+     "lang": "ko",
+     "title": "출격! 에이스 오픈을 축하합니다!",
+     "body": "함께해 주셔서 진심으로 감사합니다.\n오픈 기념 이벤트가 12월 24일 오전 9시까지 열립니다.\n즐거운 비행 되세요!"
+    },
+    {
+     "lang": "en",
+     "title": "Ace in the Void is now live!",
+     "body": "Thank you so much for joining us.\nThe launch celebration event runs until Dec 24, 09:00 (UTC+9).\nHave a great flight!"
+    },
+    {
+     "lang": "ja",
+     "title": "Ace in the Void 正式オープンおめでとうございます！",
+     "body": "ご参加いただき、心より感謝申し上げます。\nオープン記念イベントは12月24日 9:00 (UTC+9) まで開催中です。\n素敵なフライトをお楽しみください！"
+    },
+    {
+     "lang": "zh-Hans",
+     "title": "Ace in the Void 正式上线！",
+     "body": "衷心感谢您的加入。\n上线纪念活动将持续至12月24日 9:00 (UTC+9)。\n祝您飞行愉快！"
+    },
+    {
+     "lang": "zh-Hant",
+     "title": "Ace in the Void 正式上線！",
+     "body": "衷心感謝您的加入。\n上線紀念活動將持續至12月24日 9:00 (UTC+9)。\n祝您飛行愉快！"
+    },
+    {
+     "lang": "de",
+     "title": "Ace in the Void ist jetzt verfügbar!",
+     "body": "Vielen Dank, dass du dabei bist.\nDas Launch-Event läuft bis zum 24. Dezember, 09:00 Uhr (UTC+9).\nGuten Flug!"
+    },
+    {
+     "lang": "fr",
+     "title": "Ace in the Void est maintenant disponible !",
+     "body": "Merci du fond du cœur de nous rejoindre.\nL'événement de lancement se poursuit jusqu'au 24 décembre, 9h00 (UTC+9).\nBon vol !"
+    },
+    {
+     "lang": "es-419",
+     "title": "¡Ace in the Void ya está disponible!",
+     "body": "Muchas gracias por acompañarnos.\nEl evento de lanzamiento dura hasta el 24 de diciembre, 9:00 (UTC+9).\n¡Buen vuelo!"
+    },
+    {
+     "lang": "pt-BR",
+     "title": "Ace in the Void já está disponível!",
+     "body": "Muito obrigado por estar com a gente.\nO evento de lançamento vai até 24 de dezembro, 9h (UTC+9).\nBom voo!"
+    },
+    {
+     "lang": "ru",
+     "title": "Ace in the Void уже доступна!",
+     "body": "Большое спасибо, что вы с нами.\nПраздничное событие в честь запуска продлится до 24 декабря, 9:00 (UTC+9).\nПриятного полёта!"
+    },
+    {
+     "lang": "id",
+     "title": "Ace in the Void kini telah hadir!",
+     "body": "Terima kasih banyak telah bergabung bersama kami.\nEvent peluncuran berlangsung hingga 24 Desember, 09.00 (UTC+9).\nSelamat terbang!"
+    },
+    {
+     "lang": "tr",
+     "title": "Ace in the Void artık yayında!",
+     "body": "Bize katıldığınız için çok teşekkür ederiz.\nÇıkış etkinliği 24 Aralık 09:00'a (UTC+9) kadar sürüyor.\nİyi uçuşlar!"
+    },
+    {
+     "lang": "it",
+     "title": "Ace in the Void è ora disponibile!",
+     "body": "Grazie di cuore per esserti unito a noi.\nL'evento di lancio dura fino al 24 dicembre, ore 9:00 (UTC+9).\nBuon volo!"
+    },
+    {
+     "lang": "fil",
+     "title": "Live na ang Ace in the Void!",
+     "body": "Maraming salamat sa pagsama sa amin.\nTatagal ang launch event hanggang Disyembre 24, 9:00 AM (UTC+9).\nMaligayang paglipad!"
+    },
+    {
+     "lang": "ms",
+     "title": "Ace in the Void kini dilancarkan!",
+     "body": "Terima kasih kerana menyertai kami.\nAcara pelancaran berlangsung sehingga 24 Disember, 9:00 pagi (UTC+9).\nSelamat terbang!"
+    }
+   ]
+  }
+ ]
+}
