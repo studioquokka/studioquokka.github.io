@@ -2,6 +2,103 @@
  "v": 1,
  "items": [
   {
+   "id": "improve_plan_1205",
+   "kind": "notice",
+   "date": "2026-12-05",
+   "start": "2026-12-05T14:58:00Z",
+   "end": "",
+   "img": "",
+   "link": "",
+   "pin": true,
+   "tr": [
+    {
+     "lang": "ko",
+     "title": "더 재미있는 게임을 위한 대규모 개선을 준비하고 있습니다",
+     "body": "안녕하세요, 지휘관님. 항상 플레이해 주셔서 감사합니다.\n\n게임을 처음부터 더 재미있게 즐기실 수 있도록 많은 준비를 하고 있습니다. 초반 구간의 플레이 경험을 크게 개선하고, 전체 밸런스도 함께 다듬고 있습니다.\n\n자세한 내용과 일정은 준비되는 대로 다시 안내드리겠습니다. 감사합니다."
+    },
+    {
+     "lang": "en",
+     "title": "A Bigger, Better Ace in the Void Is on the Way",
+     "body": "Commanders, thank you for flying with us!\n\nWe're preparing a major update to make the game more fun from the very first stage. It includes a large overhaul of the early campaign and improvements to the overall balance.\n\nWe'll share more details and the release date soon. Thank you for your support!"
+    },
+    {
+     "lang": "ja",
+     "title": "より楽しいゲームに向けた大規模な改善を準備中です",
+     "body": "指揮官の皆さま、いつもプレイいただきありがとうございます。\n\n最初からもっと楽しく遊んでいただけるよう、さまざまな準備を進めています。序盤のプレイ体験を大きく改善し、全体のバランスも調整しています。\n\n詳細と日程は準備が整い次第お知らせします。ありがとうございます。"
+    },
+    {
+     "lang": "zh-Hans",
+     "title": "正在为更有趣的游戏准备大规模改进",
+     "body": "指挥官您好，感谢您一直以来的游玩。\n\n为了让您从一开始就玩得更开心，我们正在进行大量准备。我们将大幅改善前期的游戏体验，并同步调整整体平衡。\n\n详细内容和时间安排将在准备就绪后另行通知。谢谢！"
+    },
+    {
+     "lang": "zh-Hant",
+     "title": "正在為更有趣的遊戲準備大規模改進",
+     "body": "指揮官您好，感謝您一直以來的遊玩。\n\n為了讓您從一開始就玩得更開心，我們正在進行大量準備。我們將大幅改善前期的遊戲體驗，並同步調整整體平衡。\n\n詳細內容和時程將在準備就緒後另行通知。謝謝！"
+    },
+    {
+     "lang": "de",
+     "title": "Große Verbesserungen für noch mehr Spielspaß in Vorbereitung",
+     "body": "Kommandanten, danke, dass ihr mit uns fliegt!\n\nWir bereiten ein großes Update vor, damit das Spiel schon ab der ersten Stage mehr Spaß macht. Wir überarbeiten die frühe Kampagne umfassend und verbessern die gesamte Balance.\n\nWeitere Details und den Termin geben wir bald bekannt. Vielen Dank!"
+    },
+    {
+     "lang": "fr",
+     "title": "De grandes améliorations se préparent pour un jeu plus amusant",
+     "body": "Commandants, merci de voler avec nous !\n\nNous préparons une mise à jour majeure pour rendre le jeu plus amusant dès le premier niveau. Elle comprend une refonte importante du début de la campagne et des améliorations de l'équilibrage général.\n\nPlus de détails et la date de sortie bientôt. Merci de votre soutien !"
+    },
+    {
+     "lang": "es-419",
+     "title": "Estamos preparando grandes mejoras para un juego más divertido",
+     "body": "¡Comandantes, gracias por volar con nosotros!\n\nEstamos preparando una gran actualización para que el juego sea más divertido desde la primera etapa. Incluye una renovación importante de la campaña inicial y mejoras en el equilibrio general.\n\nPronto compartiremos más detalles y la fecha. ¡Gracias por su apoyo!"
+    },
+    {
+     "lang": "pt-BR",
+     "title": "Estamos preparando grandes melhorias para um jogo mais divertido",
+     "body": "Comandantes, obrigado por voar com a gente!\n\nEstamos preparando uma grande atualização para deixar o jogo mais divertido desde a primeira fase. Ela inclui uma grande reformulação da campanha inicial e melhorias no equilíbrio geral.\n\nEm breve divulgaremos mais detalhes e a data. Obrigado pelo apoio!"
+    },
+    {
+     "lang": "ru",
+     "title": "Готовим масштабные улучшения, чтобы игра стала интереснее",
+     "body": "Командиры, спасибо, что летаете с нами!\n\nМы готовим крупное обновление, чтобы игра была интереснее с самого первого этапа. Оно включает большую переработку начальной кампании и улучшение общего баланса.\n\nПодробности и дату выхода сообщим позже. Спасибо за поддержку!"
+    },
+    {
+     "lang": "id",
+     "title": "Kami sedang menyiapkan peningkatan besar agar game lebih seru",
+     "body": "Komandan, terima kasih telah terbang bersama kami!\n\nKami sedang menyiapkan pembaruan besar agar game lebih seru sejak tahap pertama. Pembaruan ini mencakup perombakan besar kampanye awal dan peningkatan keseimbangan secara keseluruhan.\n\nDetail dan jadwal akan segera kami umumkan. Terima kasih atas dukungannya!"
+    },
+    {
+     "lang": "th",
+     "title": "เรากำลังเตรียมการปรับปรุงครั้งใหญ่เพื่อให้เกมสนุกยิ่งขึ้น",
+     "body": "ผู้บัญชาการทุกท่าน ขอบคุณที่ร่วมบินไปกับเรา!\n\nเรากำลังเตรียมอัปเดตครั้งใหญ่เพื่อให้เกมสนุกขึ้นตั้งแต่ด่านแรก ซึ่งรวมถึงการปรับปรุงแคมเปญช่วงต้นครั้งใหญ่และการปรับสมดุลโดยรวม\n\nเราจะแจ้งรายละเอียดและกำหนดการอีกครั้งเร็ว ๆ นี้ ขอบคุณสำหรับการสนับสนุน!"
+    },
+    {
+     "lang": "tr",
+     "title": "Daha eğlenceli bir oyun için büyük iyileştirmeler hazırlıyoruz",
+     "body": "Komutanlar, bizimle uçtuğunuz için teşekkürler!\n\nOyunu ilk aşamadan itibaren daha eğlenceli hale getirmek için büyük bir güncelleme hazırlıyoruz. Bu güncelleme, erken kampanyada kapsamlı bir yenilenme ve genel dengede iyileştirmeler içeriyor.\n\nAyrıntıları ve tarihi yakında paylaşacağız. Desteğiniz için teşekkürler!"
+    },
+    {
+     "lang": "it",
+     "title": "Stiamo preparando grandi miglioramenti per un gioco più divertente",
+     "body": "Comandanti, grazie per volare con noi!\n\nStiamo preparando un grande aggiornamento per rendere il gioco più divertente fin dal primo livello. Include una profonda revisione della campagna iniziale e miglioramenti del bilanciamento generale.\n\nCondivideremo presto altri dettagli e la data di uscita. Grazie per il supporto!"
+    },
+    {
+     "lang": "ar",
+     "title": "نستعد لتحسينات كبيرة لجعل اللعبة أكثر متعة",
+     "body": "أيها القادة، شكرًا لتحليقكم معنا!\n\nنحن نجهّز تحديثًا كبيرًا لجعل اللعبة أكثر متعة منذ المرحلة الأولى. يشمل التحديث إعادة تطوير واسعة للحملة المبكرة وتحسينات على التوازن العام.\n\nسنشارك المزيد من التفاصيل وموعد الإصدار قريبًا. شكرًا لدعمكم!"
+    },
+    {
+     "lang": "fil",
+     "title": "Naghahanda kami ng malalaking pagbabago para mas maging masaya ang laro",
+     "body": "Mga Commander, salamat sa paglipad kasama namin!\n\nNaghahanda kami ng malaking update para mas maging masaya ang laro mula sa unang stage. Kasama rito ang malawakang pagbabago sa unang bahagi ng campaign at pagpapabuti ng kabuuang balanse.\n\nIbabahagi namin ang mga detalye at petsa sa lalong madaling panahon. Salamat sa inyong suporta!"
+    },
+    {
+     "lang": "ms",
+     "title": "Kami sedang menyediakan penambahbaikan besar supaya permainan lebih seronok",
+     "body": "Komander, terima kasih kerana terbang bersama kami!\n\nKami sedang menyediakan kemas kini besar supaya permainan lebih seronok sejak peringkat pertama. Ia termasuk rombakan besar kempen awal dan penambahbaikan keseimbangan keseluruhan.\n\nButiran dan tarikh akan kami kongsikan tidak lama lagi. Terima kasih atas sokongan anda!"
+    }
+   ]
+  },
+  {
    "id": "apology_early_1205",
    "kind": "notice",
    "date": "2026-12-05",
