@@ -3,7 +3,7 @@
  "items": [
   {
    "id": "apology_early_1205",
-   "kind": "event",
+   "kind": "notice",
    "date": "2026-12-05",
    "start": "2026-12-05T02:47:00Z",
    "end": "2026-12-10T00:00:00Z",
