@@ -2,203 +2,9 @@
  "v": 1,
  "items": [
   {
-   "id": "improve_plan_1205",
-   "kind": "notice",
-   "date": "2026-12-05",
-   "start": "2026-12-05T14:58:00Z",
-   "end": "",
-   "img": "",
-   "link": "",
-   "pin": true,
-   "tr": [
-    {
-     "lang": "ko",
-     "title": "더 재미있는 게임을 위한 대규모 개선을 준비하고 있습니다",
-     "body": "안녕하세요, 지휘관님. 항상 플레이해 주셔서 감사합니다.\n\n게임을 처음부터 더 재미있게 즐기실 수 있도록 많은 준비를 하고 있습니다. 초반 구간의 플레이 경험을 크게 개선하고, 전체 밸런스도 함께 다듬고 있습니다.\n\n자세한 내용과 일정은 준비되는 대로 다시 안내드리겠습니다. 감사합니다."
-    },
-    {
-     "lang": "en",
-     "title": "A Bigger, Better Ace in the Void Is on the Way",
-     "body": "Commanders, thank you for flying with us!\n\nWe're preparing a major update to make the game more fun from the very first stage. It includes a large overhaul of the early campaign and improvements to the overall balance.\n\nWe'll share more details and the release date soon. Thank you for your support!"
-    },
-    {
-     "lang": "ja",
-     "title": "より楽しいゲームに向けた大規模な改善を準備中です",
-     "body": "指揮官の皆さま、いつもプレイいただきありがとうございます。\n\n最初からもっと楽しく遊んでいただけるよう、さまざまな準備を進めています。序盤のプレイ体験を大きく改善し、全体のバランスも調整しています。\n\n詳細と日程は準備が整い次第お知らせします。ありがとうございます。"
-    },
-    {
-     "lang": "zh-Hans",
-     "title": "正在为更有趣的游戏准备大规模改进",
-     "body": "指挥官您好，感谢您一直以来的游玩。\n\n为了让您从一开始就玩得更开心，我们正在进行大量准备。我们将大幅改善前期的游戏体验，并同步调整整体平衡。\n\n详细内容和时间安排将在准备就绪后另行通知。谢谢！"
-    },
-    {
-     "lang": "zh-Hant",
-     "title": "正在為更有趣的遊戲準備大規模改進",
-     "body": "指揮官您好，感謝您一直以來的遊玩。\n\n為了讓您從一開始就玩得更開心，我們正在進行大量準備。我們將大幅改善前期的遊戲體驗，並同步調整整體平衡。\n\n詳細內容和時程將在準備就緒後另行通知。謝謝！"
-    },
-    {
-     "lang": "de",
-     "title": "Große Verbesserungen für noch mehr Spielspaß in Vorbereitung",
-     "body": "Kommandanten, danke, dass ihr mit uns fliegt!\n\nWir bereiten ein großes Update vor, damit das Spiel schon ab der ersten Stage mehr Spaß macht. Wir überarbeiten die frühe Kampagne umfassend und verbessern die gesamte Balance.\n\nWeitere Details und den Termin geben wir bald bekannt. Vielen Dank!"
-    },
-    {
-     "lang": "fr",
-     "title": "De grandes améliorations se préparent pour un jeu plus amusant",
-     "body": "Commandants, merci de voler avec nous !\n\nNous préparons une mise à jour majeure pour rendre le jeu plus amusant dès le premier niveau. Elle comprend une refonte importante du début de la campagne et des améliorations de l'équilibrage général.\n\nPlus de détails et la date de sortie bientôt. Merci de votre soutien !"
-    },
-    {
-     "lang": "es-419",
-     "title": "Estamos preparando grandes mejoras para un juego más divertido",
-     "body": "¡Comandantes, gracias por volar con nosotros!\n\nEstamos preparando una gran actualización para que el juego sea más divertido desde la primera etapa. Incluye una renovación importante de la campaña inicial y mejoras en el equilibrio general.\n\nPronto compartiremos más detalles y la fecha. ¡Gracias por su apoyo!"
-    },
-    {
-     "lang": "pt-BR",
-     "title": "Estamos preparando grandes melhorias para um jogo mais divertido",
-     "body": "Comandantes, obrigado por voar com a gente!\n\nEstamos preparando uma grande atualização para deixar o jogo mais divertido desde a primeira fase. Ela inclui uma grande reformulação da campanha inicial e melhorias no equilíbrio geral.\n\nEm breve divulgaremos mais detalhes e a data. Obrigado pelo apoio!"
-    },
-    {
-     "lang": "ru",
-     "title": "Готовим масштабные улучшения, чтобы игра стала интереснее",
-     "body": "Командиры, спасибо, что летаете с нами!\n\nМы готовим крупное обновление, чтобы игра была интереснее с самого первого этапа. Оно включает большую переработку начальной кампании и улучшение общего баланса.\n\nПодробности и дату выхода сообщим позже. Спасибо за поддержку!"
-    },
-    {
-     "lang": "id",
-     "title": "Kami sedang menyiapkan peningkatan besar agar game lebih seru",
-     "body": "Komandan, terima kasih telah terbang bersama kami!\n\nKami sedang menyiapkan pembaruan besar agar game lebih seru sejak tahap pertama. Pembaruan ini mencakup perombakan besar kampanye awal dan peningkatan keseimbangan secara keseluruhan.\n\nDetail dan jadwal akan segera kami umumkan. Terima kasih atas dukungannya!"
-    },
-    {
-     "lang": "th",
-     "title": "เรากำลังเตรียมการปรับปรุงครั้งใหญ่เพื่อให้เกมสนุกยิ่งขึ้น",
-     "body": "ผู้บัญชาการทุกท่าน ขอบคุณที่ร่วมบินไปกับเรา!\n\nเรากำลังเตรียมอัปเดตครั้งใหญ่เพื่อให้เกมสนุกขึ้นตั้งแต่ด่านแรก ซึ่งรวมถึงการปรับปรุงแคมเปญช่วงต้นครั้งใหญ่และการปรับสมดุลโดยรวม\n\nเราจะแจ้งรายละเอียดและกำหนดการอีกครั้งเร็ว ๆ นี้ ขอบคุณสำหรับการสนับสนุน!"
-    },
-    {
-     "lang": "tr",
-     "title": "Daha eğlenceli bir oyun için büyük iyileştirmeler hazırlıyoruz",
-     "body": "Komutanlar, bizimle uçtuğunuz için teşekkürler!\n\nOyunu ilk aşamadan itibaren daha eğlenceli hale getirmek için büyük bir güncelleme hazırlıyoruz. Bu güncelleme, erken kampanyada kapsamlı bir yenilenme ve genel dengede iyileştirmeler içeriyor.\n\nAyrıntıları ve tarihi yakında paylaşacağız. Desteğiniz için teşekkürler!"
-    },
-    {
-     "lang": "it",
-     "title": "Stiamo preparando grandi miglioramenti per un gioco più divertente",
-     "body": "Comandanti, grazie per volare con noi!\n\nStiamo preparando un grande aggiornamento per rendere il gioco più divertente fin dal primo livello. Include una profonda revisione della campagna iniziale e miglioramenti del bilanciamento generale.\n\nCondivideremo presto altri dettagli e la data di uscita. Grazie per il supporto!"
-    },
-    {
-     "lang": "ar",
-     "title": "نستعد لتحسينات كبيرة لجعل اللعبة أكثر متعة",
-     "body": "أيها القادة، شكرًا لتحليقكم معنا!\n\nنحن نجهّز تحديثًا كبيرًا لجعل اللعبة أكثر متعة منذ المرحلة الأولى. يشمل التحديث إعادة تطوير واسعة للحملة المبكرة وتحسينات على التوازن العام.\n\nسنشارك المزيد من التفاصيل وموعد الإصدار قريبًا. شكرًا لدعمكم!"
-    },
-    {
-     "lang": "fil",
-     "title": "Naghahanda kami ng malalaking pagbabago para mas maging masaya ang laro",
-     "body": "Mga Commander, salamat sa paglipad kasama namin!\n\nNaghahanda kami ng malaking update para mas maging masaya ang laro mula sa unang stage. Kasama rito ang malawakang pagbabago sa unang bahagi ng campaign at pagpapabuti ng kabuuang balanse.\n\nIbabahagi namin ang mga detalye at petsa sa lalong madaling panahon. Salamat sa inyong suporta!"
-    },
-    {
-     "lang": "ms",
-     "title": "Kami sedang menyediakan penambahbaikan besar supaya permainan lebih seronok",
-     "body": "Komander, terima kasih kerana terbang bersama kami!\n\nKami sedang menyediakan kemas kini besar supaya permainan lebih seronok sejak peringkat pertama. Ia termasuk rombakan besar kempen awal dan penambahbaikan keseimbangan keseluruhan.\n\nButiran dan tarikh akan kami kongsikan tidak lama lagi. Terima kasih atas sokongan anda!"
-    }
-   ]
-  },
-  {
-   "id": "apology_early_1205",
-   "kind": "notice",
-   "date": "2026-12-05",
-   "start": "2026-12-05T02:47:00Z",
-   "end": "2026-12-10T00:00:00Z",
-   "img": "img/apology_1205.jpg",
-   "link": "",
-   "pin": true,
-   "tr": [
-    {
-     "lang": "ko",
-     "title": "초반 밸런스 개선 및 사과 보상 안내",
-     "body": "Ace in the Void를 즐겨 주시는 모든 분께 진심으로 감사드립니다.\n초반 구간의 밸런스에 큰 문제가 있어 불편을 드렸습니다. 진심으로 사과드립니다.\n\n이번 업데이트에서 초반 밸런스를 대규모로 개선했습니다.\n- 적용 시각: 2026년 12월 5일 03:00 (UTC+0)\n- 퀘스트 보상 조정\n- 몬스터 체력 조정\n- 권장 전투력 정상화: 앱 업데이트 후 반영됩니다 (스토어 심사로 시간이 다소 걸릴 수 있습니다)\n\n사과의 뜻으로 기간 안에 접속하신 모든 분께 우편으로 블루 다이아 1,000개를 드립니다.\n- 받는 기간: 2026년 12월 5일 02:47 ~ 12월 10일 00:00 (UTC+0)\n- 받는 곳: 우편함\n- 기간이 지나면 받으실 수 없으니 꼭 접속해 주세요.\n\n더 좋은 게임으로 보답하겠습니다. 감사합니다."
-    },
-    {
-     "lang": "en",
-     "title": "Early Game Balance Update & Apology Gift",
-     "body": "Thank you so much for playing Ace in the Void.\nWe sincerely apologize for the serious balance issues in the early game.\n\nThis update brings a major overhaul of early game balance:\n- Applied at: Dec 5, 2026 03:00 (UTC+0)\n- Quest rewards adjusted\n- Enemy HP adjusted\n- Recommended Combat Power normalized: applied after the app update (store review may take some time)\n\nAs an apology, everyone who logs in during the period below will receive 1,000 Blue Diamonds by mail.\n- Period: Dec 5, 2026 02:47 – Dec 10, 2026 00:00 (UTC+0)\n- Where: Mailbox\n- The gift cannot be claimed after the period ends.\n\nWe will keep working hard to make the game even better. Thank you!"
-    },
-    {
-     "lang": "ja",
-     "title": "序盤バランス改善とお詫び報酬のお知らせ",
-     "body": "Ace in the Voidをお楽しみいただき、誠にありがとうございます。\n序盤のバランスに大きな問題があり、ご迷惑をおかけしました。心よりお詫び申し上げます。\n\n今回のアップデートで序盤のバランスを大幅に改善しました。\n- 適用日時: 2026年12月5日 03:00 (UTC+0)\n- クエスト報酬の調整\n- モンスター体力の調整\n- 推奨戦闘力の正常化: アプリのアップデート後に反映されます（ストア審査のため少しお時間がかかる場合があります）\n\nお詫びとして、期間中にログインされた皆様にメールでブルーダイヤ1,000個をお贈りします。\n- 受け取り期間: 2026年12月5日 02:47 ~ 12月10日 00:00 (UTC+0)\n- 受け取り場所: メールボックス\n- 期間を過ぎると受け取れませんので、ぜひログインしてください。\n\nより良いゲームでお応えできるよう努めてまいります。ありがとうございます。"
-    },
-    {
-     "lang": "zh-Hans",
-     "title": "前期平衡优化及致歉补偿公告",
-     "body": "衷心感谢您对 Ace in the Void 的支持。\n前期内容存在严重的平衡问题，给您带来了不便，我们深表歉意。\n\n本次更新对前期平衡进行了大规模优化：\n- 生效时间: 2026年12月5日 03:00 (UTC+0)\n- 调整任务奖励\n- 调整怪物生命值\n- 推荐战斗力修正：将在应用更新后生效（因商店审核可能需要一些时间）\n\n为表歉意，活动期间登录的所有玩家都将通过邮件获得 1,000 颗蓝钻。\n- 领取期间：2026年12月5日 02:47 ~ 12月10日 00:00 (UTC+0)\n- 领取位置：邮箱\n- 超过期间将无法领取，请务必登录。\n\n我们会以更好的游戏回报大家。谢谢！"
-    },
-    {
-     "lang": "zh-Hant",
-     "title": "前期平衡優化及致歉補償公告",
-     "body": "衷心感謝您對 Ace in the Void 的支持。\n前期內容存在嚴重的平衡問題，造成您的不便，我們深感抱歉。\n\n本次更新對前期平衡進行了大規模優化：\n- 生效時間: 2026年12月5日 03:00 (UTC+0)\n- 調整任務獎勵\n- 調整怪物生命值\n- 推薦戰鬥力修正：將在應用程式更新後生效（因商店審核可能需要一些時間）\n\n為表歉意，活動期間登入的所有玩家都將透過郵件獲得 1,000 顆藍鑽。\n- 領取期間：2026年12月5日 02:47 ~ 12月10日 00:00 (UTC+0)\n- 領取位置：信箱\n- 超過期間將無法領取，請務必登入。\n\n我們會以更好的遊戲回報大家。謝謝！"
-    },
-    {
-     "lang": "de",
-     "title": "Balance-Update für den Spielstart & Entschuldigungsgeschenk",
-     "body": "Vielen Dank, dass ihr Ace in the Void spielt.\nWir entschuldigen uns aufrichtig für die schweren Balance-Probleme am Spielanfang.\n\nMit diesem Update haben wir die Balance am Spielanfang umfassend überarbeitet:\n- Gültig ab: 5. Dez. 2026, 03:00 (UTC+0)\n- Questbelohnungen angepasst\n- Gegner-LP angepasst\n- Empfohlene Kampfkraft korrigiert: wird nach dem App-Update wirksam (die Store-Prüfung kann etwas dauern)\n\nAls Entschuldigung erhalten alle, die sich im unten genannten Zeitraum einloggen, 1.000 Blaue Diamanten per Post.\n- Zeitraum: 5. Dez. 2026, 02:47 – 10. Dez. 2026, 00:00 (UTC+0)\n- Wo: Postfach\n- Nach Ablauf des Zeitraums kann das Geschenk nicht mehr abgeholt werden.\n\nWir arbeiten weiter hart daran, das Spiel noch besser zu machen. Vielen Dank!"
-    },
-    {
-     "lang": "fr",
-     "title": "Rééquilibrage du début de jeu et cadeau d'excuses",
-     "body": "Merci beaucoup de jouer à Ace in the Void.\nNous vous présentons nos sincères excuses pour les graves problèmes d'équilibrage du début de jeu.\n\nCette mise à jour apporte un rééquilibrage majeur du début de jeu :\n- Application: 5 déc. 2026 03:00 (UTC+0)\n- Récompenses de quêtes ajustées\n- PV des ennemis ajustés\n- Puissance de combat recommandée corrigée : appliquée après la prochaine mise à jour (la validation du store peut prendre un peu de temps)\n\nEn guise d'excuses, toute personne qui se connecte pendant la période ci-dessous recevra 1 000 Diamants bleus par courrier.\n- Période : 5 déc. 2026 02:47 – 10 déc. 2026 00:00 (UTC+0)\n- Où : Boîte aux lettres\n- Le cadeau ne pourra plus être récupéré après la fin de la période.\n\nNous continuerons à travailler dur pour améliorer le jeu. Merci !"
-    },
-    {
-     "lang": "es-419",
-     "title": "Mejora del balance inicial y regalo de disculpa",
-     "body": "¡Muchas gracias por jugar Ace in the Void!\nPedimos sinceras disculpas por los graves problemas de balance al inicio del juego.\n\nEsta actualización trae una gran mejora del balance inicial:\n- Aplicación: 5 dic 2026 03:00 (UTC+0)\n- Ajuste de recompensas de misiones\n- Ajuste de PV de enemigos\n- Poder de combate recomendado corregido: se aplicará tras la actualización de la app (la revisión de la tienda puede tardar un poco)\n\nComo disculpa, todas las personas que inicien sesión durante el periodo indicado recibirán 1,000 Diamantes azules por correo.\n- Periodo: 5 dic 2026 02:47 – 10 dic 2026 00:00 (UTC+0)\n- Dónde: Buzón\n- El regalo no se podrá reclamar después de que termine el periodo.\n\nSeguiremos trabajando para mejorar el juego. ¡Gracias!"
-    },
-    {
-     "lang": "pt-BR",
-     "title": "Melhoria no balanceamento inicial e presente de desculpas",
-     "body": "Muito obrigado por jogar Ace in the Void!\nPedimos sinceras desculpas pelos graves problemas de balanceamento no início do jogo.\n\nEsta atualização traz uma grande melhoria no balanceamento inicial:\n- Aplicação: 5 dez. 2026 03:00 (UTC+0)\n- Recompensas de missões ajustadas\n- PV dos inimigos ajustados\n- Poder de combate recomendado corrigido: aplicado após a atualização do app (a análise da loja pode levar algum tempo)\n\nComo pedido de desculpas, todos que entrarem no jogo durante o período abaixo receberão 1.000 Diamantes Azuis pelo correio.\n- Período: 5 dez. 2026 02:47 – 10 dez. 2026 00:00 (UTC+0)\n- Onde: Caixa de correio\n- O presente não poderá ser resgatado após o fim do período.\n\nContinuaremos trabalhando para deixar o jogo ainda melhor. Obrigado!"
-    },
-    {
-     "lang": "ru",
-     "title": "Улучшение баланса начала игры и подарок с извинениями",
-     "body": "Большое спасибо, что играете в Ace in the Void!\nПриносим искренние извинения за серьёзные проблемы с балансом в начале игры.\n\nВ этом обновлении мы масштабно улучшили баланс начала игры:\n- Вступает в силу: 5 дек. 2026 03:00 (UTC+0)\n- Изменены награды за задания\n- Изменено здоровье врагов\n- Рекомендуемая боевая мощь исправлена: вступит в силу после обновления приложения (проверка в магазине может занять некоторое время)\n\nВ качестве извинения все, кто войдёт в игру в указанный период, получат по почте 1 000 синих алмазов.\n- Период: 5 дек. 2026 02:47 – 10 дек. 2026 00:00 (UTC+0)\n- Где: Почта\n- После окончания периода подарок получить нельзя.\n\nМы продолжим работать, чтобы сделать игру ещё лучше. Спасибо!"
-    },
-    {
-     "lang": "id",
-     "title": "Perbaikan Keseimbangan Awal Game & Hadiah Permintaan Maaf",
-     "body": "Terima kasih banyak telah memainkan Ace in the Void!\nKami mohon maaf yang sebesar-besarnya atas masalah keseimbangan yang serius di awal game.\n\nPembaruan ini membawa perbaikan besar pada keseimbangan awal game:\n- Berlaku: 5 Des 2026 03.00 (UTC+0)\n- Penyesuaian hadiah misi\n- Penyesuaian HP musuh\n- Kekuatan Tempur yang disarankan dinormalkan: berlaku setelah pembaruan aplikasi (peninjauan toko mungkin memakan waktu)\n\nSebagai permintaan maaf, semua yang login selama periode di bawah akan menerima 1.000 Berlian Biru melalui surat.\n- Periode: 5 Des 2026 02.47 – 10 Des 2026 00.00 (UTC+0)\n- Tempat: Kotak Surat\n- Hadiah tidak dapat diklaim setelah periode berakhir.\n\nKami akan terus berusaha membuat game ini lebih baik. Terima kasih!"
-    },
-    {
-     "lang": "th",
-     "title": "ปรับสมดุลช่วงต้นเกมและของขวัญขออภัย",
-     "body": "ขอบคุณที่เล่น Ace in the Void เป็นอย่างยิ่ง\nเราขออภัยอย่างสุดซึ้งสำหรับปัญหาสมดุลที่ร้ายแรงในช่วงต้นเกม\n\nอัปเดตนี้ได้ปรับปรุงสมดุลช่วงต้นเกมครั้งใหญ่:\n- มีผลเวลา: 5 ธ.ค. 2026 03:00 (UTC+0)\n- ปรับรางวัลภารกิจ\n- ปรับพลังชีวิตของศัตรู\n- ปรับพลังต่อสู้แนะนำให้เป็นปกติ: จะมีผลหลังอัปเดตแอป (การตรวจสอบของสโตร์อาจใช้เวลาสักครู่)\n\nเพื่อเป็นการขออภัย ทุกคนที่เข้าเกมในช่วงเวลาด้านล่างจะได้รับเพชรสีน้ำเงิน 1,000 เม็ดทางจดหมาย\n- ช่วงเวลา: 5 ธ.ค. 2026 02:47 – 10 ธ.ค. 2026 00:00 (UTC+0)\n- รับได้ที่: กล่องจดหมาย\n- หลังสิ้นสุดช่วงเวลาจะไม่สามารถรับของขวัญได้\n\nเราจะพัฒนาเกมให้ดียิ่งขึ้นต่อไป ขอบคุณครับ/ค่ะ"
-    },
-    {
-     "lang": "tr",
-     "title": "Oyun Başı Denge Güncellemesi ve Özür Hediyesi",
-     "body": "Ace in the Void'u oynadığınız için çok teşekkür ederiz!\nOyunun başındaki ciddi denge sorunları için içtenlikle özür dileriz.\n\nBu güncelleme oyun başı dengesinde büyük bir iyileştirme getiriyor:\n- Geçerlilik: 5 Ara 2026 03:00 (UTC+0)\n- Görev ödülleri ayarlandı\n- Düşman canı ayarlandı\n- Önerilen Savaş Gücü düzeltildi: uygulama güncellemesinden sonra geçerli olacak (mağaza incelemesi biraz zaman alabilir)\n\nÖzür olarak, aşağıdaki süre içinde giriş yapan herkese posta yoluyla 1.000 Mavi Elmas verilecektir.\n- Süre: 5 Ara 2026 02:47 – 10 Ara 2026 00:00 (UTC+0)\n- Nerede: Posta kutusu\n- Süre bittikten sonra hediye alınamaz.\n\nOyunu daha da iyi hale getirmek için çalışmaya devam edeceğiz. Teşekkürler!"
-    },
-    {
-     "lang": "it",
-     "title": "Ribilanciamento di inizio gioco e regalo di scuse",
-     "body": "Grazie mille per giocare ad Ace in the Void!\nCi scusiamo sinceramente per i gravi problemi di bilanciamento all'inizio del gioco.\n\nQuesto aggiornamento porta un importante ribilanciamento dell'inizio del gioco:\n- Applicazione: 5 dic 2026 03:00 (UTC+0)\n- Ricompense delle missioni modificate\n- PS dei nemici modificati\n- Potenza di combattimento consigliata corretta: applicata dopo il prossimo aggiornamento (la revisione dello store potrebbe richiedere del tempo)\n\nCome scusa, chiunque acceda durante il periodo indicato riceverà 1.000 Diamanti blu tramite posta.\n- Periodo: 5 dic 2026 02:47 – 10 dic 2026 00:00 (UTC+0)\n- Dove: Casella di posta\n- Il regalo non potrà essere riscattato dopo la fine del periodo.\n\nContinueremo a impegnarci per migliorare il gioco. Grazie!"
-    },
-    {
-     "lang": "ar",
-     "title": "تحسين توازن بداية اللعبة وهدية اعتذار",
-     "body": "شكرًا جزيلًا لك على لعب Ace in the Void!\nنعتذر بصدق عن مشكلات التوازن الكبيرة في بداية اللعبة.\n\nيقدّم هذا التحديث تحسينًا كبيرًا لتوازن بداية اللعبة:\n- وقت التطبيق: 5 ديسمبر 2026 03:00 (UTC+0)\n- تعديل مكافآت المهام\n- تعديل نقاط صحة الأعداء\n- تصحيح القوة القتالية الموصى بها: يُطبَّق بعد تحديث التطبيق (قد تستغرق مراجعة المتجر بعض الوقت)\n\nاعتذارًا منا، سيحصل كل من يسجّل الدخول خلال الفترة أدناه على 1,000 ماسة زرقاء عبر البريد.\n- الفترة: 5 ديسمبر 2026 02:47 – 10 ديسمبر 2026 00:00 (UTC+0)\n- المكان: صندوق البريد\n- لا يمكن استلام الهدية بعد انتهاء الفترة.\n\nسنواصل العمل لجعل اللعبة أفضل. شكرًا لك!"
-    },
-    {
-     "lang": "fil",
-     "title": "Pagpapabuti ng Balanse sa Simula ng Laro at Regalong Paumanhin",
-     "body": "Maraming salamat sa paglalaro ng Ace in the Void!\nTaos-puso kaming humihingi ng paumanhin sa malalaking problema sa balanse sa simula ng laro.\n\nMalaking pagpapabuti sa balanse ng simula ng laro ang hatid ng update na ito:\n- Magkakabisa: Dis 5, 2026 03:00 (UTC+0)\n- Inayos ang mga gantimpala ng quest\n- Inayos ang HP ng mga kalaban\n- Inayos ang inirerekomendang Combat Power: magkakabisa pagkatapos ng app update (maaaring matagalan ang review ng store)\n\nBilang paumanhin, lahat ng mag-log in sa panahong nakasaad sa ibaba ay makakatanggap ng 1,000 Blue Diamond sa mail.\n- Panahon: Dis 5, 2026 02:47 – Dis 10, 2026 00:00 (UTC+0)\n- Saan: Mailbox\n- Hindi na makukuha ang regalo pagkatapos ng panahon.\n\nPatuloy naming pagagandahin ang laro. Salamat!"
-    },
-    {
-     "lang": "ms",
-     "title": "Penambahbaikan Imbangan Awal Permainan & Hadiah Permohonan Maaf",
-     "body": "Terima kasih banyak kerana bermain Ace in the Void!\nKami memohon maaf yang setulusnya atas masalah imbangan yang serius pada awal permainan.\n\nKemas kini ini membawa penambahbaikan besar pada imbangan awal permainan:\n- Berkuat kuasa: 5 Dis 2026 03:00 (UTC+0)\n- Pelarasan ganjaran misi\n- Pelarasan HP musuh\n- Kuasa Tempur disyorkan dinormalkan: berkuat kuasa selepas kemas kini aplikasi (semakan kedai mungkin mengambil sedikit masa)\n\nSebagai tanda maaf, semua yang log masuk dalam tempoh di bawah akan menerima 1,000 Berlian Biru melalui mel.\n- Tempoh: 5 Dis 2026 02:47 – 10 Dis 2026 00:00 (UTC+0)\n- Di mana: Peti Mel\n- Hadiah tidak boleh dituntut selepas tempoh tamat.\n\nKami akan terus berusaha menjadikan permainan lebih baik. Terima kasih!"
-    }
-   ]
-  },
-  {
    "id": "softlaunch_2026",
    "kind": "notice",
-   "date": "2026-12-02",
+   "date": "2026-12-15",
    "start": "",
    "end": "",
    "img": "",
@@ -295,7 +101,7 @@
   {
    "id": "open_2026",
    "kind": "notice",
-   "date": "2026-11-30",
+   "date": "2026-12-15",
    "start": "",
    "end": "2026-12-31T09:00:00+09:00",
    "img": "img/open_2026.jpg",
@@ -382,7 +188,7 @@
   {
    "id": "pickup_griffin_2026",
    "kind": "event",
-   "date": "2026-12-04",
+   "date": "2026-12-15",
    "start": "",
    "end": "2026-12-24T09:00:00+09:00",
    "img": "img/pickup_griffin_2026.jpg",
@@ -392,94 +198,94 @@
     {
      "lang": "ko",
      "title": "특별 전투기 소환: 그리핀",
-     "body": "<color=#3FD0E6>◆ 기간</color><pos=6.0em>2026년 12월 3일 00:00 ~ 12월 24일 00:00 (UTC+0)\n<color=#3FD0E6>◆ 확률업</color><pos=6.0em>신화 획득 시 50% 그리핀\n<color=#3FD0E6>◆ 마일리지</color><pos=6.0em>소환 1회 1개 ㆍ 300개 = 그리핀 교환\n<color=#3FD0E6>◆ 종료 후</color><pos=6.0em>일정 기간 뒤 전투기 소환에 추가"
+     "body": "<color=#3FD0E6>◆ 기간</color><pos=6.0em>2026년 12월 24일 00:00 (UTC+0) 까지\n<color=#3FD0E6>◆ 확률업</color><pos=6.0em>신화 획득 시 50% 그리핀\n<color=#3FD0E6>◆ 마일리지</color><pos=6.0em>소환 1회 1개 ㆍ 300개 = 그리핀 교환\n<color=#3FD0E6>◆ 종료 후</color><pos=6.0em>일정 기간 뒤 전투기 소환에 추가"
     },
     {
      "lang": "en",
      "title": "Rate Up: Griffin",
-     "body": "<color=#3FD0E6>◆ Period</color><pos=6.6em>Dec 3, 2026 00:00 – Dec 24, 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate Up</color><pos=6.6em>50% Griffin on Mythic\n<color=#3FD0E6>◆ Mileage</color><pos=6.6em>1 per summon · 300 = Griffin\n<color=#3FD0E6>◆ After End</color><pos=6.6em>Joins Fighter Summon some time later"
+     "body": "<color=#3FD0E6>◆ Period</color><pos=6.6em>Until Dec 24, 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate Up</color><pos=6.6em>50% Griffin on Mythic\n<color=#3FD0E6>◆ Mileage</color><pos=6.6em>1 per summon · 300 = Griffin\n<color=#3FD0E6>◆ After End</color><pos=6.6em>Joins Fighter Summon some time later"
     },
     {
      "lang": "ja",
      "title": "特別召喚: グリフィン",
-     "body": "<color=#3FD0E6>◆ 期間</color><pos=8.1em>2026年12月3日 00:00 ~ 12月24日 00:00 (UTC+0)\n<color=#3FD0E6>◆ ピックアップ</color><pos=8.1em>ミシック獲得時 50% グリフィン\n<color=#3FD0E6>◆ マイレージ</color><pos=8.1em>召喚1回で1個・300個 = グリフィンと交換\n<color=#3FD0E6>◆ 終了後</color><pos=8.1em>一定期間を経て戦闘機召喚に追加"
+     "body": "<color=#3FD0E6>◆ 期間</color><pos=8.1em>2026年12月24日 00:00 (UTC+0) まで\n<color=#3FD0E6>◆ ピックアップ</color><pos=8.1em>ミシック獲得時 50% グリフィン\n<color=#3FD0E6>◆ マイレージ</color><pos=8.1em>召喚1回で1個・300個 = グリフィンと交換\n<color=#3FD0E6>◆ 終了後</color><pos=8.1em>一定期間を経て戦闘機召喚に追加"
     },
     {
      "lang": "zh-Hans",
      "title": "特别召唤：狮鹫",
-     "body": "<color=#3FD0E6>◆ 时间</color><pos=5.6em>2026年12月3日 00:00 ~ 12月24日 00:00 (UTC+0)\n<color=#3FD0E6>◆ UP目标</color><pos=5.6em>获得神话时 50% 狮鹫\n<color=#3FD0E6>◆ 积分</color><pos=5.6em>每次召唤1个 · 300个 = 兑换狮鹫\n<color=#3FD0E6>◆ 结束后</color><pos=5.6em>一段时间后加入战机召唤"
+     "body": "<color=#3FD0E6>◆ 时间</color><pos=5.6em>至2026年12月24日 00:00 (UTC+0)\n<color=#3FD0E6>◆ UP目标</color><pos=5.6em>获得神话时 50% 狮鹫\n<color=#3FD0E6>◆ 积分</color><pos=5.6em>每次召唤1个 · 300个 = 兑换狮鹫\n<color=#3FD0E6>◆ 结束后</color><pos=5.6em>一段时间后加入战机召唤"
     },
     {
      "lang": "zh-Hant",
      "title": "特別召喚：獅鷲",
-     "body": "<color=#3FD0E6>◆ 時間</color><pos=5.6em>2026年12月3日 00:00 ~ 12月24日 00:00 (UTC+0)\n<color=#3FD0E6>◆ 機率UP</color><pos=5.6em>獲得神話時 50% 獅鷲\n<color=#3FD0E6>◆ 里程</color><pos=5.6em>每次召喚1個 · 300個 = 兌換獅鷲\n<color=#3FD0E6>◆ 結束後</color><pos=5.6em>一段時間後加入戰機召喚"
+     "body": "<color=#3FD0E6>◆ 時間</color><pos=5.6em>至2026年12月24日 00:00 (UTC+0)\n<color=#3FD0E6>◆ 機率UP</color><pos=5.6em>獲得神話時 50% 獅鷲\n<color=#3FD0E6>◆ 里程</color><pos=5.6em>每次召喚1個 · 300個 = 兌換獅鷲\n<color=#3FD0E6>◆ 結束後</color><pos=5.6em>一段時間後加入戰機召喚"
     },
     {
      "lang": "de",
      "title": "Rate-Up: Griffin",
-     "body": "<color=#3FD0E6>◆ Zeitraum</color><pos=7.2em>3. Dez. 2026, 00:00 – 24. Dez. 2026, 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate-Up</color><pos=7.2em>50 % Griffin bei Mythisch\n<color=#3FD0E6>◆ Meilen</color><pos=7.2em>1 pro Beschwörung · 300 = Griffin\n<color=#3FD0E6>◆ Nach Ende</color><pos=7.2em>Einige Zeit später in Jäger-Beschwörung"
+     "body": "<color=#3FD0E6>◆ Zeitraum</color><pos=7.2em>Bis zum 24. Dez. 2026, 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate-Up</color><pos=7.2em>50 % Griffin bei Mythisch\n<color=#3FD0E6>◆ Meilen</color><pos=7.2em>1 pro Beschwörung · 300 = Griffin\n<color=#3FD0E6>◆ Nach Ende</color><pos=7.2em>Einige Zeit später in Jäger-Beschwörung"
     },
     {
      "lang": "fr",
      "title": "Invocation spéciale : Griffin",
-     "body": "<color=#3FD0E6>◆ Période</color><pos=9.5em>3 déc. 2026 00:00 – 24 déc. 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Taux augmenté</color><pos=9.5em>50 % Griffin sur Mythique\n<color=#3FD0E6>◆ Jetons</color><pos=9.5em>1 par invocation · 300 = Griffin\n<color=#3FD0E6>◆ Après la fin</color><pos=9.5em>Plus tard : Invocation de chasseur"
+     "body": "<color=#3FD0E6>◆ Période</color><pos=9.5em>Jusqu'au 24 déc. 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Taux augmenté</color><pos=9.5em>50 % Griffin sur Mythique\n<color=#3FD0E6>◆ Jetons</color><pos=9.5em>1 par invocation · 300 = Griffin\n<color=#3FD0E6>◆ Après la fin</color><pos=9.5em>Plus tard : Invocation de chasseur"
     },
     {
      "lang": "es-419",
      "title": "Invocación especial: Griffin",
-     "body": "<color=#3FD0E6>◆ Periodo</color><pos=10.2em>3 dic 2026 00:00 – 24 dic 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Prob. aumentada</color><pos=10.2em>50% Griffin al obtener Mítico\n<color=#3FD0E6>◆ Millaje</color><pos=10.2em>1 por invocación · 300 = Griffin\n<color=#3FD0E6>◆ Tras el fin</color><pos=10.2em>Tiempo después: Invocación de caza"
+     "body": "<color=#3FD0E6>◆ Periodo</color><pos=10.2em>Hasta el 24 dic 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Prob. aumentada</color><pos=10.2em>50% Griffin al obtener Mítico\n<color=#3FD0E6>◆ Millaje</color><pos=10.2em>1 por invocación · 300 = Griffin\n<color=#3FD0E6>◆ Tras el fin</color><pos=10.2em>Tiempo después: Invocación de caza"
     },
     {
      "lang": "pt-BR",
      "title": "Invocação especial: Griffin",
-     "body": "<color=#3FD0E6>◆ Período</color><pos=11.3em>3 dez. 2026 00:00 – 24 dez. 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Chance aumentada</color><pos=11.3em>50% Griffin ao obter Mítico\n<color=#3FD0E6>◆ Milhagem</color><pos=11.3em>1 por invocação · 300 = Griffin\n<color=#3FD0E6>◆ Após o fim</color><pos=11.3em>Algum tempo depois: Invocação de caça"
+     "body": "<color=#3FD0E6>◆ Período</color><pos=11.3em>Até 24 dez. 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Chance aumentada</color><pos=11.3em>50% Griffin ao obter Mítico\n<color=#3FD0E6>◆ Milhagem</color><pos=11.3em>1 por invocação · 300 = Griffin\n<color=#3FD0E6>◆ Após o fim</color><pos=11.3em>Algum tempo depois: Invocação de caça"
     },
     {
      "lang": "ru",
      "title": "Особый призыв: Гриффин",
-     "body": "<color=#3FD0E6>◆ Период</color><pos=11.5em>3 дек. 2026 00:00 – 24 дек. 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Повышенный шанс</color><pos=11.5em>Мифический: 50% Гриффин\n<color=#3FD0E6>◆ Очки призыва</color><pos=11.5em>1 за призыв · 300 = Гриффин\n<color=#3FD0E6>◆ После конца</color><pos=11.5em>Позже: Призыв истребителей"
+     "body": "<color=#3FD0E6>◆ Период</color><pos=11.5em>До 24 дек. 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Повышенный шанс</color><pos=11.5em>Мифический: 50% Гриффин\n<color=#3FD0E6>◆ Очки призыва</color><pos=11.5em>1 за призыв · 300 = Гриффин\n<color=#3FD0E6>◆ После конца</color><pos=11.5em>Позже: Призыв истребителей"
     },
     {
      "lang": "id",
      "title": "Rate Up: Griffin",
-     "body": "<color=#3FD0E6>◆ Periode</color><pos=9.9em>3 Des 2026 00.00 – 24 Des 2026 00.00 (UTC+0)\n<color=#3FD0E6>◆ Rate Up</color><pos=9.9em>50% Griffin saat dapat Mitis\n<color=#3FD0E6>◆ Mileage</color><pos=9.9em>1 per Panggil · 300 = Griffin\n<color=#3FD0E6>◆ Setelah berakhir</color><pos=9.9em>Nanti: Panggil Jet Tempur"
+     "body": "<color=#3FD0E6>◆ Periode</color><pos=9.9em>Hingga 24 Des 2026 00.00 (UTC+0)\n<color=#3FD0E6>◆ Rate Up</color><pos=9.9em>50% Griffin saat dapat Mitis\n<color=#3FD0E6>◆ Mileage</color><pos=9.9em>1 per Panggil · 300 = Griffin\n<color=#3FD0E6>◆ Setelah berakhir</color><pos=9.9em>Nanti: Panggil Jet Tempur"
     },
     {
      "lang": "th",
      "title": "Rate Up: Griffin",
-     "body": "<color=#3FD0E6>◆ ระยะเวลา</color><pos=6.1em>3 ธ.ค. 2026 00:00 – 24 ธ.ค. 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate Up</color><pos=6.1em>50% Griffin เมื่อได้ Mythic\n<color=#3FD0E6>◆ Mileage</color><pos=6.1em>Summon ละ 1 · 300 = Griffin\n<color=#3FD0E6>◆ หลังสิ้นสุด</color><pos=6.1em>เข้าร่วม Fighter Summon ในภายหลัง"
+     "body": "<color=#3FD0E6>◆ ระยะเวลา</color><pos=6.1em>จนถึง 24 ธ.ค. 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate Up</color><pos=6.1em>50% Griffin เมื่อได้ Mythic\n<color=#3FD0E6>◆ Mileage</color><pos=6.1em>Summon ละ 1 · 300 = Griffin\n<color=#3FD0E6>◆ หลังสิ้นสุด</color><pos=6.1em>เข้าร่วม Fighter Summon ในภายหลัง"
     },
     {
      "lang": "tr",
      "title": "Özel Çağırma: Griffin",
-     "body": "<color=#3FD0E6>◆ Süre</color><pos=8.7em>3 Ara 2026 00:00 – 24 Ara 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Oran artışı</color><pos=8.7em>Mitik çıkınca %50 Griffin\n<color=#3FD0E6>◆ Mil</color><pos=8.7em>Çağırma başına 1 · 300 = Griffin\n<color=#3FD0E6>◆ Bitişten sonra</color><pos=8.7em>Bir süre sonra: Savaş Uçağı Çağırma"
+     "body": "<color=#3FD0E6>◆ Süre</color><pos=8.7em>24 Ara 2026 00:00 (UTC+0) tarihine kadar\n<color=#3FD0E6>◆ Oran artışı</color><pos=8.7em>Mitik çıkınca %50 Griffin\n<color=#3FD0E6>◆ Mil</color><pos=8.7em>Çağırma başına 1 · 300 = Griffin\n<color=#3FD0E6>◆ Bitişten sonra</color><pos=8.7em>Bir süre sonra: Savaş Uçağı Çağırma"
     },
     {
      "lang": "it",
      "title": "Evocazione speciale: Griffin",
-     "body": "<color=#3FD0E6>◆ Periodo</color><pos=9.9em>3 dic 2026 00:00 – 24 dic 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Prob. aumentata</color><pos=9.9em>50% Griffin con un Mitico\n<color=#3FD0E6>◆ Punti mileage</color><pos=9.9em>1 per evocazione · 300 = Griffin\n<color=#3FD0E6>◆ Dopo la fine</color><pos=9.9em>Qualche tempo dopo: Evocazione caccia"
+     "body": "<color=#3FD0E6>◆ Periodo</color><pos=9.9em>Fino al 24 dic 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Prob. aumentata</color><pos=9.9em>50% Griffin con un Mitico\n<color=#3FD0E6>◆ Punti mileage</color><pos=9.9em>1 per evocazione · 300 = Griffin\n<color=#3FD0E6>◆ Dopo la fine</color><pos=9.9em>Qualche tempo dopo: Evocazione caccia"
     },
     {
      "lang": "ar",
      "title": "Rate Up: Griffin",
-     "body": "<color=#3FD0E6>◆ الفترة</color><pos=8.5em>3 ديسمبر 2026 00:00 – 24 ديسمبر 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate Up</color><pos=8.5em>50% Griffin عند الحصول على Mythic\n<color=#3FD0E6>◆ Mileage</color><pos=8.5em>1 لكل Summon · 300 = Griffin\n<color=#3FD0E6>◆ بعد الانتهاء</color><pos=8.5em>ينضم لاحقًا إلى Fighter Summon"
+     "body": "<color=#3FD0E6>◆ الفترة</color><pos=8.5em>حتى 24 ديسمبر 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate Up</color><pos=8.5em>50% Griffin عند الحصول على Mythic\n<color=#3FD0E6>◆ Mileage</color><pos=8.5em>1 لكل Summon · 300 = Griffin\n<color=#3FD0E6>◆ بعد الانتهاء</color><pos=8.5em>ينضم لاحقًا إلى Fighter Summon"
     },
     {
      "lang": "fil",
      "title": "Espesyal na Pagtawag: Griffin",
-     "body": "<color=#3FD0E6>◆ Panahon</color><pos=12.9em>Dis 3, 2026 00:00 – Dis 24, 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Mas Mataas na Tsansa</color><pos=12.9em>50% Griffin kapag Mitiko\n<color=#3FD0E6>◆ Ipon</color><pos=12.9em>1 bawat Pagtawag · 300 = Griffin\n<color=#3FD0E6>◆ Pagkatapos</color><pos=12.9em>Kalaunan: Pagtawag ng Manlalaban"
+     "body": "<color=#3FD0E6>◆ Panahon</color><pos=12.9em>Hanggang Dis 24, 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Mas Mataas na Tsansa</color><pos=12.9em>50% Griffin kapag Mitiko\n<color=#3FD0E6>◆ Ipon</color><pos=12.9em>1 bawat Pagtawag · 300 = Griffin\n<color=#3FD0E6>◆ Pagkatapos</color><pos=12.9em>Kalaunan: Pagtawag ng Manlalaban"
     },
     {
      "lang": "ms",
      "title": "Kadar Naik: Griffin",
-     "body": "<color=#3FD0E6>◆ Tempoh</color><pos=9.5em>3 Dis 2026 00:00 – 24 Dis 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Kadar Naik</color><pos=9.5em>50% Griffin apabila dapat Mitos\n<color=#3FD0E6>◆ Mata Kumpulan</color><pos=9.5em>1 setiap Seruan · 300 = Griffin\n<color=#3FD0E6>◆ Selepas tamat</color><pos=9.5em>Kemudian: Seruan Jet Pejuang"
+     "body": "<color=#3FD0E6>◆ Tempoh</color><pos=9.5em>Sehingga 24 Dis 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Kadar Naik</color><pos=9.5em>50% Griffin apabila dapat Mitos\n<color=#3FD0E6>◆ Mata Kumpulan</color><pos=9.5em>1 setiap Seruan · 300 = Griffin\n<color=#3FD0E6>◆ Selepas tamat</color><pos=9.5em>Kemudian: Seruan Jet Pejuang"
     }
    ]
   },
   {
    "id": "pickup_pico_2026",
    "kind": "event",
-   "date": "2026-12-04",
+   "date": "2026-12-15",
    "start": "",
    "end": "2027-01-21T09:00:00+09:00",
    "img": "img/pickup_pico_2026.jpg",
@@ -489,87 +295,87 @@
     {
      "lang": "ko",
      "title": "특별 조종사 소환: 토끼 로봇 피코",
-     "body": "<color=#3FD0E6>◆ 기간</color><pos=6.0em>2026년 12월 3일 00:00 ~ 2027년 1월 21일 00:00 (UTC+0)\n<color=#3FD0E6>◆ 확률업</color><pos=6.0em>신화 획득 시 50% 토끼 로봇 피코\n<color=#3FD0E6>◆ 마일리지</color><pos=6.0em>소환 1회 1개 ㆍ 300개 = 토끼 로봇 피코 교환\n<color=#3FD0E6>◆ 종료 후</color><pos=6.0em>일정 기간 뒤 조종사 소환에 추가"
+     "body": "<color=#3FD0E6>◆ 기간</color><pos=6.0em>2027년 1월 21일 00:00 (UTC+0) 까지\n<color=#3FD0E6>◆ 확률업</color><pos=6.0em>신화 획득 시 50% 토끼 로봇 피코\n<color=#3FD0E6>◆ 마일리지</color><pos=6.0em>소환 1회 1개 ㆍ 300개 = 토끼 로봇 피코 교환\n<color=#3FD0E6>◆ 종료 후</color><pos=6.0em>일정 기간 뒤 조종사 소환에 추가"
     },
     {
      "lang": "en",
      "title": "Rate Up: Rabbit Bot Pico",
-     "body": "<color=#3FD0E6>◆ Period</color><pos=6.6em>Dec 3, 2026 00:00 – Jan 21, 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate Up</color><pos=6.6em>50% Rabbit Bot Pico on Mythic\n<color=#3FD0E6>◆ Mileage</color><pos=6.6em>1 per summon · 300 = Rabbit Bot Pico\n<color=#3FD0E6>◆ After End</color><pos=6.6em>Joins Pilot Summon some time later"
+     "body": "<color=#3FD0E6>◆ Period</color><pos=6.6em>Until Jan 21, 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate Up</color><pos=6.6em>50% Rabbit Bot Pico on Mythic\n<color=#3FD0E6>◆ Mileage</color><pos=6.6em>1 per summon · 300 = Rabbit Bot Pico\n<color=#3FD0E6>◆ After End</color><pos=6.6em>Joins Pilot Summon some time later"
     },
     {
      "lang": "ja",
      "title": "特別召喚: うさぎロボ・ピコ",
-     "body": "<color=#3FD0E6>◆ 期間</color><pos=8.1em>2026年12月3日 00:00 ~ 2027年1月21日 00:00 (UTC+0)\n<color=#3FD0E6>◆ ピックアップ</color><pos=8.1em>ミシック獲得時 50% うさぎロボ・ピコ\n<color=#3FD0E6>◆ マイレージ</color><pos=8.1em>召喚1回で1個・300個 = うさぎロボ・ピコと交換\n<color=#3FD0E6>◆ 終了後</color><pos=8.1em>一定期間を経てパイロット召喚に追加"
+     "body": "<color=#3FD0E6>◆ 期間</color><pos=8.1em>2027年1月21日 00:00 (UTC+0) まで\n<color=#3FD0E6>◆ ピックアップ</color><pos=8.1em>ミシック獲得時 50% うさぎロボ・ピコ\n<color=#3FD0E6>◆ マイレージ</color><pos=8.1em>召喚1回で1個・300個 = うさぎロボ・ピコと交換\n<color=#3FD0E6>◆ 終了後</color><pos=8.1em>一定期間を経てパイロット召喚に追加"
     },
     {
      "lang": "zh-Hans",
      "title": "特别召唤：兔子机器人皮可",
-     "body": "<color=#3FD0E6>◆ 时间</color><pos=5.6em>2026年12月3日 00:00 ~ 2027年1月21日 00:00 (UTC+0)\n<color=#3FD0E6>◆ UP目标</color><pos=5.6em>获得神话时 50% 兔子机器人皮可\n<color=#3FD0E6>◆ 积分</color><pos=5.6em>每次召唤1个 · 300个 = 兑换兔子机器人皮可\n<color=#3FD0E6>◆ 结束后</color><pos=5.6em>一段时间后加入飞行员召唤"
+     "body": "<color=#3FD0E6>◆ 时间</color><pos=5.6em>至2027年1月21日 00:00 (UTC+0)\n<color=#3FD0E6>◆ UP目标</color><pos=5.6em>获得神话时 50% 兔子机器人皮可\n<color=#3FD0E6>◆ 积分</color><pos=5.6em>每次召唤1个 · 300个 = 兑换兔子机器人皮可\n<color=#3FD0E6>◆ 结束后</color><pos=5.6em>一段时间后加入飞行员召唤"
     },
     {
      "lang": "zh-Hant",
      "title": "特別召喚：兔子機器人皮可",
-     "body": "<color=#3FD0E6>◆ 時間</color><pos=5.6em>2026年12月3日 00:00 ~ 2027年1月21日 00:00 (UTC+0)\n<color=#3FD0E6>◆ 機率UP</color><pos=5.6em>獲得神話時 50% 兔子機器人皮可\n<color=#3FD0E6>◆ 里程</color><pos=5.6em>每次召喚1個 · 300個 = 兌換兔子機器人皮可\n<color=#3FD0E6>◆ 結束後</color><pos=5.6em>一段時間後加入飛行員召喚"
+     "body": "<color=#3FD0E6>◆ 時間</color><pos=5.6em>至2027年1月21日 00:00 (UTC+0)\n<color=#3FD0E6>◆ 機率UP</color><pos=5.6em>獲得神話時 50% 兔子機器人皮可\n<color=#3FD0E6>◆ 里程</color><pos=5.6em>每次召喚1個 · 300個 = 兌換兔子機器人皮可\n<color=#3FD0E6>◆ 結束後</color><pos=5.6em>一段時間後加入飛行員召喚"
     },
     {
      "lang": "de",
      "title": "Rate-Up: Hasenroboter Pico",
-     "body": "<color=#3FD0E6>◆ Zeitraum</color><pos=7.2em>3. Dez. 2026, 00:00 – 21. Jan. 2027, 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate-Up</color><pos=7.2em>50 % Hasenroboter Pico bei Mythisch\n<color=#3FD0E6>◆ Meilen</color><pos=7.2em>1 pro Beschwörung · 300 = Hasenroboter Pico\n<color=#3FD0E6>◆ Nach Ende</color><pos=7.2em>Einige Zeit später in Piloten-Beschwörung"
+     "body": "<color=#3FD0E6>◆ Zeitraum</color><pos=7.2em>Bis zum 21. Jan. 2027, 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate-Up</color><pos=7.2em>50 % Hasenroboter Pico bei Mythisch\n<color=#3FD0E6>◆ Meilen</color><pos=7.2em>1 pro Beschwörung · 300 = Hasenroboter Pico\n<color=#3FD0E6>◆ Nach Ende</color><pos=7.2em>Einige Zeit später in Piloten-Beschwörung"
     },
     {
      "lang": "fr",
      "title": "Invocation spéciale : Robot lapin Pico",
-     "body": "<color=#3FD0E6>◆ Période</color><pos=9.5em>3 déc. 2026 00:00 – 21 janv. 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Taux augmenté</color><pos=9.5em>50 % Robot lapin Pico sur Mythique\n<color=#3FD0E6>◆ Jetons</color><pos=9.5em>1 par invocation · 300 = Robot lapin Pico\n<color=#3FD0E6>◆ Après la fin</color><pos=9.5em>Plus tard : Invocation de pilote"
+     "body": "<color=#3FD0E6>◆ Période</color><pos=9.5em>Jusqu'au 21 janv. 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Taux augmenté</color><pos=9.5em>50 % Robot lapin Pico sur Mythique\n<color=#3FD0E6>◆ Jetons</color><pos=9.5em>1 par invocation · 300 = Robot lapin Pico\n<color=#3FD0E6>◆ Après la fin</color><pos=9.5em>Plus tard : Invocation de pilote"
     },
     {
      "lang": "es-419",
      "title": "Invocación especial: Robot conejo Pico",
-     "body": "<color=#3FD0E6>◆ Periodo</color><pos=10.2em>3 dic 2026 00:00 – 21 ene 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Prob. aumentada</color><pos=10.2em>50% Robot conejo Pico al obtener Mítico\n<color=#3FD0E6>◆ Millaje</color><pos=10.2em>1 por invocación · 300 = Robot conejo Pico\n<color=#3FD0E6>◆ Tras el fin</color><pos=10.2em>Tiempo después: Invocación de piloto"
+     "body": "<color=#3FD0E6>◆ Periodo</color><pos=10.2em>Hasta el 21 ene 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Prob. aumentada</color><pos=10.2em>50% Robot conejo Pico al obtener Mítico\n<color=#3FD0E6>◆ Millaje</color><pos=10.2em>1 por invocación · 300 = Robot conejo Pico\n<color=#3FD0E6>◆ Tras el fin</color><pos=10.2em>Tiempo después: Invocación de piloto"
     },
     {
      "lang": "pt-BR",
      "title": "Invocação especial: Robô coelho Pico",
-     "body": "<color=#3FD0E6>◆ Período</color><pos=11.3em>3 dez. 2026 00:00 – 21 jan. 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Chance aumentada</color><pos=11.3em>50% Robô coelho Pico ao obter Mítico\n<color=#3FD0E6>◆ Milhagem</color><pos=11.3em>1 por invocação · 300 = Robô coelho Pico\n<color=#3FD0E6>◆ Após o fim</color><pos=11.3em>Algum tempo depois: Invocação de piloto"
+     "body": "<color=#3FD0E6>◆ Período</color><pos=11.3em>Até 21 jan. 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Chance aumentada</color><pos=11.3em>50% Robô coelho Pico ao obter Mítico\n<color=#3FD0E6>◆ Milhagem</color><pos=11.3em>1 por invocação · 300 = Robô coelho Pico\n<color=#3FD0E6>◆ Após o fim</color><pos=11.3em>Algum tempo depois: Invocação de piloto"
     },
     {
      "lang": "ru",
      "title": "Особый призыв: Робот-кролик Пико",
-     "body": "<color=#3FD0E6>◆ Период</color><pos=11.5em>3 дек. 2026 00:00 – 21 янв. 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Повышенный шанс</color><pos=11.5em>Мифический: 50% Робот-кролик Пико\n<color=#3FD0E6>◆ Очки призыва</color><pos=11.5em>1 за призыв · 300 = Робот-кролик Пико\n<color=#3FD0E6>◆ После конца</color><pos=11.5em>Позже: Призыв пилотов"
+     "body": "<color=#3FD0E6>◆ Период</color><pos=11.5em>До 21 янв. 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Повышенный шанс</color><pos=11.5em>Мифический: 50% Робот-кролик Пико\n<color=#3FD0E6>◆ Очки призыва</color><pos=11.5em>1 за призыв · 300 = Робот-кролик Пико\n<color=#3FD0E6>◆ После конца</color><pos=11.5em>Позже: Призыв пилотов"
     },
     {
      "lang": "id",
      "title": "Rate Up: Robot Kelinci Pico",
-     "body": "<color=#3FD0E6>◆ Periode</color><pos=9.9em>3 Des 2026 00.00 – 21 Jan 2027 00.00 (UTC+0)\n<color=#3FD0E6>◆ Rate Up</color><pos=9.9em>50% Robot Kelinci Pico saat dapat Mitis\n<color=#3FD0E6>◆ Mileage</color><pos=9.9em>1 per Panggil · 300 = Robot Kelinci Pico\n<color=#3FD0E6>◆ Setelah berakhir</color><pos=9.9em>Nanti: Panggil Pilot"
+     "body": "<color=#3FD0E6>◆ Periode</color><pos=9.9em>Hingga 21 Jan 2027 00.00 (UTC+0)\n<color=#3FD0E6>◆ Rate Up</color><pos=9.9em>50% Robot Kelinci Pico saat dapat Mitis\n<color=#3FD0E6>◆ Mileage</color><pos=9.9em>1 per Panggil · 300 = Robot Kelinci Pico\n<color=#3FD0E6>◆ Setelah berakhir</color><pos=9.9em>Nanti: Panggil Pilot"
     },
     {
      "lang": "th",
      "title": "Rate Up: Rabbit Bot Pico",
-     "body": "<color=#3FD0E6>◆ ระยะเวลา</color><pos=6.1em>3 ธ.ค. 2026 00:00 – 21 ม.ค. 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate Up</color><pos=6.1em>50% Rabbit Bot Pico เมื่อได้ Mythic\n<color=#3FD0E6>◆ Mileage</color><pos=6.1em>Summon ละ 1 · 300 = Rabbit Bot Pico\n<color=#3FD0E6>◆ หลังสิ้นสุด</color><pos=6.1em>เข้าร่วม Pilot Summon ในภายหลัง"
+     "body": "<color=#3FD0E6>◆ ระยะเวลา</color><pos=6.1em>จนถึง 21 ม.ค. 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate Up</color><pos=6.1em>50% Rabbit Bot Pico เมื่อได้ Mythic\n<color=#3FD0E6>◆ Mileage</color><pos=6.1em>Summon ละ 1 · 300 = Rabbit Bot Pico\n<color=#3FD0E6>◆ หลังสิ้นสุด</color><pos=6.1em>เข้าร่วม Pilot Summon ในภายหลัง"
     },
     {
      "lang": "tr",
      "title": "Özel Çağırma: Tavşan Robot Pico",
-     "body": "<color=#3FD0E6>◆ Süre</color><pos=8.7em>3 Ara 2026 00:00 – 21 Oca 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Oran artışı</color><pos=8.7em>Mitik çıkınca %50 Tavşan Robot Pico\n<color=#3FD0E6>◆ Mil</color><pos=8.7em>Çağırma başına 1 · 300 = Tavşan Robot Pico\n<color=#3FD0E6>◆ Bitişten sonra</color><pos=8.7em>Bir süre sonra: Pilot Çağırma"
+     "body": "<color=#3FD0E6>◆ Süre</color><pos=8.7em>21 Oca 2027 00:00 (UTC+0) tarihine kadar\n<color=#3FD0E6>◆ Oran artışı</color><pos=8.7em>Mitik çıkınca %50 Tavşan Robot Pico\n<color=#3FD0E6>◆ Mil</color><pos=8.7em>Çağırma başına 1 · 300 = Tavşan Robot Pico\n<color=#3FD0E6>◆ Bitişten sonra</color><pos=8.7em>Bir süre sonra: Pilot Çağırma"
     },
     {
      "lang": "it",
      "title": "Evocazione speciale: Robot coniglio Pico",
-     "body": "<color=#3FD0E6>◆ Periodo</color><pos=9.9em>3 dic 2026 00:00 – 21 gen 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Prob. aumentata</color><pos=9.9em>50% Robot coniglio Pico con un Mitico\n<color=#3FD0E6>◆ Punti mileage</color><pos=9.9em>1 per evocazione · 300 = Robot coniglio Pico\n<color=#3FD0E6>◆ Dopo la fine</color><pos=9.9em>Qualche tempo dopo: Evocazione pilota"
+     "body": "<color=#3FD0E6>◆ Periodo</color><pos=9.9em>Fino al 21 gen 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Prob. aumentata</color><pos=9.9em>50% Robot coniglio Pico con un Mitico\n<color=#3FD0E6>◆ Punti mileage</color><pos=9.9em>1 per evocazione · 300 = Robot coniglio Pico\n<color=#3FD0E6>◆ Dopo la fine</color><pos=9.9em>Qualche tempo dopo: Evocazione pilota"
     },
     {
      "lang": "ar",
      "title": "Rate Up: Rabbit Bot Pico",
-     "body": "<color=#3FD0E6>◆ الفترة</color><pos=8.5em>3 ديسمبر 2026 00:00 – 21 يناير 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate Up</color><pos=8.5em>50% Rabbit Bot Pico عند الحصول على Mythic\n<color=#3FD0E6>◆ Mileage</color><pos=8.5em>1 لكل Summon · 300 = Rabbit Bot Pico\n<color=#3FD0E6>◆ بعد الانتهاء</color><pos=8.5em>ينضم لاحقًا إلى Pilot Summon"
+     "body": "<color=#3FD0E6>◆ الفترة</color><pos=8.5em>حتى 21 يناير 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate Up</color><pos=8.5em>50% Rabbit Bot Pico عند الحصول على Mythic\n<color=#3FD0E6>◆ Mileage</color><pos=8.5em>1 لكل Summon · 300 = Rabbit Bot Pico\n<color=#3FD0E6>◆ بعد الانتهاء</color><pos=8.5em>ينضم لاحقًا إلى Pilot Summon"
     },
     {
      "lang": "fil",
      "title": "Espesyal na Pagtawag: Robot na Kuneho Pico",
-     "body": "<color=#3FD0E6>◆ Panahon</color><pos=12.9em>Dis 3, 2026 00:00 – Ene 21, 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Mas Mataas na Tsansa</color><pos=12.9em>50% Robot na Kuneho Pico kapag Mitiko\n<color=#3FD0E6>◆ Ipon</color><pos=12.9em>1 bawat Pagtawag · 300 = Robot na Kuneho Pico\n<color=#3FD0E6>◆ Pagkatapos</color><pos=12.9em>Kalaunan: Pagtawag ng Piloto"
+     "body": "<color=#3FD0E6>◆ Panahon</color><pos=12.9em>Hanggang Ene 21, 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Mas Mataas na Tsansa</color><pos=12.9em>50% Robot na Kuneho Pico kapag Mitiko\n<color=#3FD0E6>◆ Ipon</color><pos=12.9em>1 bawat Pagtawag · 300 = Robot na Kuneho Pico\n<color=#3FD0E6>◆ Pagkatapos</color><pos=12.9em>Kalaunan: Pagtawag ng Piloto"
     },
     {
      "lang": "ms",
      "title": "Kadar Naik: Robot Arnab Pico",
-     "body": "<color=#3FD0E6>◆ Tempoh</color><pos=9.5em>3 Dis 2026 00:00 – 21 Jan 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Kadar Naik</color><pos=9.5em>50% Robot Arnab Pico apabila dapat Mitos\n<color=#3FD0E6>◆ Mata Kumpulan</color><pos=9.5em>1 setiap Seruan · 300 = Robot Arnab Pico\n<color=#3FD0E6>◆ Selepas tamat</color><pos=9.5em>Kemudian: Seruan Juruterbang"
+     "body": "<color=#3FD0E6>◆ Tempoh</color><pos=9.5em>Sehingga 21 Jan 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Kadar Naik</color><pos=9.5em>50% Robot Arnab Pico apabila dapat Mitos\n<color=#3FD0E6>◆ Mata Kumpulan</color><pos=9.5em>1 setiap Seruan · 300 = Robot Arnab Pico\n<color=#3FD0E6>◆ Selepas tamat</color><pos=9.5em>Kemudian: Seruan Juruterbang"
     }
    ]
   }
