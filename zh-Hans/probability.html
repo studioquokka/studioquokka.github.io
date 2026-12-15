@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ace in the Void 概率信息</title><style>body{font-family:system-ui,sans-serif;max-width:900px;margin:auto;padding:16px;background:#0b1220;color:#e8eef8}table{border-collapse:collapse;width:100%;margin:8px 0 24px}th,td{border:1px solid #33415c;padding:6px 8px;text-align:end}th{background:#16223a}td:first-child,th:first-child{text-align:start}h2{color:#6fe3ff;border-bottom:1px solid #33415c}small{color:#9aa8c0}</style>
-<h1>Ace in the Void 概率型道具概率信息</h1><small>根据与游戏内召唤相同的数据自动生成 · 生成日期 2026-12-04 · 概率四舍五入至小数点后第四位</small>
+<h1>Ace in the Void 概率型道具概率信息</h1><small>根据与游戏内召唤相同的数据自动生成 · 生成日期 2026-12-14 · 概率四舍五入至小数点后第四位</small>
 <h2>战机召唤</h2><p>1次 蓝钻 150 / 10次 蓝钻 1500 · 召唤等级提升后，更高品质的概率会增加。</p>
 <table><tr><th>召唤等级</th><th>累计召唤</th><th>英雄</th><th>传说</th><th>神话</th></tr>
 <tr><td>Lv.1</td><td>0次起</td><td>99.0000%</td><td>1.0000%</td><td>0.0000%</td></tr>
@@ -105,10 +105,13 @@
 <p>神话飞行员：无论获取途径，同一神话飞行员第6次起 = 万能飞行员军牌 1个。</p>
 <h2>商店商品中的随机箱</h2><p>每个箱子按下列概率各决定一项（有多个箱子时，每个箱子分别独立决定）。</p>
 <h2>作为游戏奖励获得的随机箱</h2><p>这些是通过战斗、任务等游戏奖励获得的箱子。每个箱子按下列概率各决定一项（有多个箱子时，每个箱子分别独立决定）。仅列出目前有获取途径的箱子。</p>
-<h2>装备合成（随机套装）</h2><p>在装备界面的 [合成] 中，可将4件相同部位、相同品质的装备合成为1件高一级品质的装备。大多数合成会保留相同套装，但在以下阶段，可使用该品质任意套装的4件装备，结果套装按以下概率决定（部位与材料相同）。本游戏没有保底或补正系统。</p>
+<h2>装备合成（随机套装）</h2><p>在装备界面 [合成] 中，将4件相同部位、相同品级的装备（不限套装）合成为1件高一品级的装备。结果套装按下表概率决定（部位与材料相同）。普通 → 优秀 仅主武器为随机，其他部位的优秀装备只有一种，因此获得该装备。神话 → 超越 为制作而非合成。没有保底或补偿机制。</p>
+<h4>普通 → 优秀</h4><table data-k="merge:0"><tr><th>结果套装</th><th>概率</th></tr><tr><td>火力</td><td>33.3333%</td></tr><tr><td>加速</td><td>33.3333%</td></tr><tr><td>决战</td><td>33.3333%</td></tr></table>
 <h4>优秀 → 稀有</h4><table data-k="merge:1"><tr><th>结果套装</th><th>概率</th></tr><tr><td>火力</td><td>33.3333%</td></tr><tr><td>加速</td><td>33.3333%</td></tr><tr><td>决战</td><td>33.3333%</td></tr></table>
+<h4>稀有 → 英雄</h4><table data-k="merge:2"><tr><th>结果套装</th><th>概率</th></tr><tr><td>火力</td><td>33.3333%</td></tr><tr><td>加速</td><td>33.3333%</td></tr><tr><td>决战</td><td>33.3333%</td></tr></table>
 <h4>英雄 → 传说</h4><table data-k="merge:3"><tr><th>结果套装</th><th>概率</th></tr><tr><td>聚光透镜团</td><td>16.6667%</td></tr><tr><td>速射炮列</td><td>16.6667%</td></tr><tr><td>风暴制导队</td><td>16.6667%</td></tr><tr><td>重力力场队</td><td>16.6667%</td></tr><tr><td>群体司令部</td><td>16.6667%</td></tr><tr><td>风暴散弹</td><td>16.6667%</td></tr></table>
-<h2>反应堆选项</h2><p>每条反应堆输出线有3行选项。[选项变更] 1次 = 反应堆电芯1个（每锁定1行 +1个），重新决定未锁定的行（首次获得选项不消耗）。每行分别决定类型和等级，数值按类型和等级固定。同一输出线的3行必为不同类型。没有保底或补偿系统。</p>
+<h4>传说 → 神话</h4><table data-k="merge:4"><tr><th>结果套装</th><th>概率</th></tr><tr><td>聚光透镜团</td><td>16.6667%</td></tr><tr><td>速射炮列</td><td>16.6667%</td></tr><tr><td>风暴制导队</td><td>16.6667%</td></tr><tr><td>重力力场队</td><td>16.6667%</td></tr><tr><td>群体司令部</td><td>16.6667%</td></tr><tr><td>风暴散弹</td><td>16.6667%</td></tr></table>
+<h2>反应堆选项</h2><p>每条反应堆输出线有3行选项。[选项变更] 1次 = 反应堆电芯1个（每锁定1行 +1个），重新决定未锁定的行（首次获得选项也消耗相同数量）。每行分别决定类型和等级，数值按类型和等级固定。同一输出线的3行必为不同类型。没有保底或补偿系统。</p>
 <p><b>等级</b>概率对所有输出线、所有类型均相同。</p>
 <table data-k="core_grade"><tr><th>等级</th><th>概率</th></tr><tr data-g="0"><td>普通</td><td>35.0000%</td></tr><tr data-g="1"><td>优秀</td><td>28.0000%</td></tr><tr data-g="2"><td>稀有</td><td>20.0000%</td></tr><tr data-g="3"><td>英雄</td><td>12.0000%</td></tr><tr data-g="4"><td>传说</td><td>4.0000%</td></tr><tr data-g="5"><td>神话</td><td>1.0000%</td></tr></table>
 <p><b>类型</b> = 该输出线可出现的类型之一（概率见下）。同一输出线的类型概率全部相同。表中概率以第1行为准；第2、3行会排除前面行和锁定行的类型，剩余类型按表中比例重新分配。各等级栏的数值 = 出现该等级时的数值。</p>
