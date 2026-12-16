@@ -164,6 +164,11 @@
      "body": "Terima kasih banyak telah bergabung bersama kami.\nEvent peluncuran berlangsung hingga 31 Des 2026 00.00 (UTC+0).\nPanggil Spesial (Griffin, Robot Kelinci Pico) juga sudah dibuka.\nSelamat terbang!"
     },
     {
+     "lang": "th",
+     "title": "Ace in the Void เปิดให้บริการแล้ว!",
+     "body": "ขอบคุณเป็นอย่างยิ่งที่มาร่วมกับเรา\nอีเวนต์ฉลองเปิดตัวจัดขึ้นจนถึง 31 ธ.ค. 2026 00:00 (UTC+0)\nอัญเชิญพิเศษ (กริฟฟิน, หุ่นยนต์กระต่าย ปิโกะ) เปิดแล้วเช่นกัน\nขอให้สนุกกับการบิน!"
+    },
+    {
      "lang": "tr",
      "title": "Ace in the Void artık yayında!",
      "body": "Bize katıldığınız için çok teşekkür ederiz.\nÇıkış etkinliği 31 Ara 2026 00:00 (UTC+0) tarihine kadar sürüyor.\nÖzel Çağırma (Griffin, Tavşan Robot Pico) da açıldı.\nİyi uçuşlar!"
@@ -172,6 +177,11 @@
      "lang": "it",
      "title": "Ace in the Void è ora disponibile!",
      "body": "Grazie di cuore per esserti unito a noi.\nL'evento di lancio dura fino al 31 dic 2026 00:00 (UTC+0).\nAnche le evocazioni speciali (Griffin, Robot coniglio Pico) sono aperte.\nBuon volo!"
+    },
+    {
+     "lang": "ar",
+     "title": "Ace in the Void متاحة الآن!",
+     "body": "شكرًا جزيلًا لانضمامك إلينا.\nفعالية الاحتفال بالإطلاق مستمرة حتى 31 ديسمبر 2026 00:00 (UTC+0).\nالاستدعاء الخاص (غريفين، الروبوت الأرنب بيكو) مفتوح أيضًا.\nنتمنى لك طيرانًا ممتعًا!"
     },
     {
      "lang": "fil",
@@ -223,12 +233,12 @@
     {
      "lang": "de",
      "title": "Rate-Up: Griffin",
-     "body": "<color=#3FD0E6>◆ Zeitraum</color><pos=7.2em>Bis zum 31. Dez. 2026, 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate-Up</color><pos=7.2em>50 % Griffin bei Mythisch\n<color=#3FD0E6>◆ Meilen</color><pos=7.2em>1 pro Beschwörung · 300 = Griffin\n<color=#3FD0E6>◆ Nach Ende</color><pos=7.2em>Einige Zeit später in Jäger-Beschwörung"
+     "body": "<color=#3FD0E6>◆ Zeitraum</color><pos=7.2em>Bis zum 31. Dez. 2026, 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate-Up</color><pos=7.2em>Bei Mythisch: 50 % Griffin\n<color=#3FD0E6>◆ Meilen</color><pos=7.2em>1 pro Beschwörung · 300 = Griffin\n<color=#3FD0E6>◆ Nach Ende</color><pos=7.2em>Einige Zeit später in Jäger-Beschwörung"
     },
     {
      "lang": "fr",
      "title": "Invocation spéciale : Griffin",
-     "body": "<color=#3FD0E6>◆ Période</color><pos=9.5em>Jusqu'au 31 déc. 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Taux augmenté</color><pos=9.5em>50 % Griffin sur Mythique\n<color=#3FD0E6>◆ Jetons</color><pos=9.5em>1 par invocation · 300 = Griffin\n<color=#3FD0E6>◆ Après la fin</color><pos=9.5em>Plus tard : Invocation de chasseur"
+     "body": "<color=#3FD0E6>◆ Période</color><pos=9.5em>Jusqu'au 31 déc. 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Taux augmenté</color><pos=9.5em>Mythique obtenu : 50 % Griffin\n<color=#3FD0E6>◆ Jetons</color><pos=9.5em>1 par invocation · 300 = Griffin\n<color=#3FD0E6>◆ Après la fin</color><pos=9.5em>Plus tard : Invocation de chasseur"
     },
     {
      "lang": "es-419",
@@ -252,8 +262,8 @@
     },
     {
      "lang": "th",
-     "title": "Rate Up: Griffin",
-     "body": "<color=#3FD0E6>◆ ระยะเวลา</color><pos=6.1em>จนถึง 31 ธ.ค. 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate Up</color><pos=6.1em>50% Griffin เมื่อได้ Mythic\n<color=#3FD0E6>◆ Mileage</color><pos=6.1em>Summon ละ 1 · 300 = Griffin\n<color=#3FD0E6>◆ หลังสิ้นสุด</color><pos=6.1em>เข้าร่วม Fighter Summon ในภายหลัง"
+     "title": "อัญเชิญเครื่องบินรบพิเศษ: กริฟฟิน",
+     "body": "<color=#3FD0E6>◆ ระยะเวลา</color><pos=6.1em>จนถึง 31 ธ.ค. 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ เรทอัป</color><pos=6.1em>50% กริฟฟิน เมื่อได้มิธิก\n<color=#3FD0E6>◆ ไมล์</color><pos=6.1em>อัญเชิญ 1 ครั้ง ได้ 1 · 300 = กริฟฟิน\n<color=#3FD0E6>◆ หลังสิ้นสุด</color><pos=6.1em>เข้าร่วมอัญเชิญเครื่องบินรบในภายหลัง"
     },
     {
      "lang": "tr",
@@ -267,13 +277,13 @@
     },
     {
      "lang": "ar",
-     "title": "Rate Up: Griffin",
-     "body": "<color=#3FD0E6>◆ الفترة</color><pos=8.5em>حتى 31 ديسمبر 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate Up</color><pos=8.5em>50% Griffin عند الحصول على Mythic\n<color=#3FD0E6>◆ Mileage</color><pos=8.5em>1 لكل Summon · 300 = Griffin\n<color=#3FD0E6>◆ بعد الانتهاء</color><pos=8.5em>ينضم لاحقًا إلى Fighter Summon"
+     "title": "استدعاء المقاتلات الخاص: غريفين",
+     "body": "<color=#3FD0E6>◆ الفترة</color><pos=9.6em>حتى 31 ديسمبر 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ زيادة الاحتمال</color><pos=9.6em>50% غريفين عند الحصول على خرافي\n<color=#3FD0E6>◆ الأميال</color><pos=9.6em>1 لكل استدعاء · 300 = غريفين\n<color=#3FD0E6>◆ بعد الانتهاء</color><pos=9.6em>ينضم لاحقًا إلى استدعاء المقاتلات"
     },
     {
      "lang": "fil",
      "title": "Espesyal na Pagtawag: Griffin",
-     "body": "<color=#3FD0E6>◆ Panahon</color><pos=12.9em>Hanggang Dis 31, 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Mas Mataas na Tsansa</color><pos=12.9em>50% Griffin kapag Mitiko\n<color=#3FD0E6>◆ Ipon</color><pos=12.9em>1 bawat Pagtawag · 300 = Griffin\n<color=#3FD0E6>◆ Pagkatapos</color><pos=12.9em>Kalaunan: Pagtawag ng Manlalaban"
+     "body": "<color=#3FD0E6>◆ Panahon</color><pos=12.9em>Hanggang Dis 31, 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Mas Mataas na Tsansa</color><pos=12.9em>50% Griffin kapag nakakuha ng Mitiko\n<color=#3FD0E6>◆ Ipon</color><pos=12.9em>1 bawat Pagtawag · 300 = Griffin\n<color=#3FD0E6>◆ Pagkatapos</color><pos=12.9em>Kalaunan: Pagtawag ng Manlalaban"
     },
     {
      "lang": "ms",
@@ -320,12 +330,12 @@
     {
      "lang": "de",
      "title": "Rate-Up: Hasenroboter Pico",
-     "body": "<color=#3FD0E6>◆ Zeitraum</color><pos=7.2em>Bis zum 21. Jan. 2027, 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate-Up</color><pos=7.2em>50 % Hasenroboter Pico bei Mythisch\n<color=#3FD0E6>◆ Meilen</color><pos=7.2em>1 pro Beschwörung · 300 = Hasenroboter Pico\n<color=#3FD0E6>◆ Nach Ende</color><pos=7.2em>Einige Zeit später in Piloten-Beschwörung"
+     "body": "<color=#3FD0E6>◆ Zeitraum</color><pos=7.2em>Bis zum 21. Jan. 2027, 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate-Up</color><pos=7.2em>Bei Mythisch: 50 % Hasenroboter Pico\n<color=#3FD0E6>◆ Meilen</color><pos=7.2em>1 pro Beschwörung · 300 = Hasenroboter Pico\n<color=#3FD0E6>◆ Nach Ende</color><pos=7.2em>Einige Zeit später in Piloten-Beschwörung"
     },
     {
      "lang": "fr",
      "title": "Invocation spéciale : Robot lapin Pico",
-     "body": "<color=#3FD0E6>◆ Période</color><pos=9.5em>Jusqu'au 21 janv. 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Taux augmenté</color><pos=9.5em>50 % Robot lapin Pico sur Mythique\n<color=#3FD0E6>◆ Jetons</color><pos=9.5em>1 par invocation · 300 = Robot lapin Pico\n<color=#3FD0E6>◆ Après la fin</color><pos=9.5em>Plus tard : Invocation de pilote"
+     "body": "<color=#3FD0E6>◆ Période</color><pos=9.5em>Jusqu'au 21 janv. 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Taux augmenté</color><pos=9.5em>Mythique obtenu : 50 % Robot lapin Pico\n<color=#3FD0E6>◆ Jetons</color><pos=9.5em>1 par invocation · 300 = Robot lapin Pico\n<color=#3FD0E6>◆ Après la fin</color><pos=9.5em>Plus tard : Invocation de pilote"
     },
     {
      "lang": "es-419",
@@ -349,8 +359,8 @@
     },
     {
      "lang": "th",
-     "title": "Rate Up: Rabbit Bot Pico",
-     "body": "<color=#3FD0E6>◆ ระยะเวลา</color><pos=6.1em>จนถึง 21 ม.ค. 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate Up</color><pos=6.1em>50% Rabbit Bot Pico เมื่อได้ Mythic\n<color=#3FD0E6>◆ Mileage</color><pos=6.1em>Summon ละ 1 · 300 = Rabbit Bot Pico\n<color=#3FD0E6>◆ หลังสิ้นสุด</color><pos=6.1em>เข้าร่วม Pilot Summon ในภายหลัง"
+     "title": "อัญเชิญนักบินพิเศษ: หุ่นยนต์กระต่าย ปิโกะ",
+     "body": "<color=#3FD0E6>◆ ระยะเวลา</color><pos=6.1em>จนถึง 21 ม.ค. 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ เรทอัป</color><pos=6.1em>50% หุ่นยนต์กระต่าย ปิโกะ เมื่อได้มิธิก\n<color=#3FD0E6>◆ ไมล์</color><pos=6.1em>อัญเชิญ 1 ครั้ง ได้ 1 · 300 = หุ่นยนต์กระต่าย ปิโกะ\n<color=#3FD0E6>◆ หลังสิ้นสุด</color><pos=6.1em>เข้าร่วมอัญเชิญนักบินในภายหลัง"
     },
     {
      "lang": "tr",
@@ -364,18 +374,309 @@
     },
     {
      "lang": "ar",
-     "title": "Rate Up: Rabbit Bot Pico",
-     "body": "<color=#3FD0E6>◆ الفترة</color><pos=8.5em>حتى 21 يناير 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate Up</color><pos=8.5em>50% Rabbit Bot Pico عند الحصول على Mythic\n<color=#3FD0E6>◆ Mileage</color><pos=8.5em>1 لكل Summon · 300 = Rabbit Bot Pico\n<color=#3FD0E6>◆ بعد الانتهاء</color><pos=8.5em>ينضم لاحقًا إلى Pilot Summon"
+     "title": "استدعاء الطيارين الخاص: الروبوت الأرنب بيكو",
+     "body": "<color=#3FD0E6>◆ الفترة</color><pos=9.6em>حتى 21 يناير 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ زيادة الاحتمال</color><pos=9.6em>50% الروبوت الأرنب بيكو عند الحصول على خرافي\n<color=#3FD0E6>◆ الأميال</color><pos=9.6em>1 لكل استدعاء · 300 = الروبوت الأرنب بيكو\n<color=#3FD0E6>◆ بعد الانتهاء</color><pos=9.6em>ينضم لاحقًا إلى استدعاء الطيارين"
     },
     {
      "lang": "fil",
      "title": "Espesyal na Pagtawag: Robot na Kuneho Pico",
-     "body": "<color=#3FD0E6>◆ Panahon</color><pos=12.9em>Hanggang Ene 21, 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Mas Mataas na Tsansa</color><pos=12.9em>50% Robot na Kuneho Pico kapag Mitiko\n<color=#3FD0E6>◆ Ipon</color><pos=12.9em>1 bawat Pagtawag · 300 = Robot na Kuneho Pico\n<color=#3FD0E6>◆ Pagkatapos</color><pos=12.9em>Kalaunan: Pagtawag ng Piloto"
+     "body": "<color=#3FD0E6>◆ Panahon</color><pos=12.9em>Hanggang Ene 21, 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Mas Mataas na Tsansa</color><pos=12.9em>50% Robot na Kuneho Pico kapag nakakuha ng Mitiko\n<color=#3FD0E6>◆ Ipon</color><pos=12.9em>1 bawat Pagtawag · 300 = Robot na Kuneho Pico\n<color=#3FD0E6>◆ Pagkatapos</color><pos=12.9em>Kalaunan: Pagtawag ng Piloto"
     },
     {
      "lang": "ms",
      "title": "Kadar Naik: Robot Arnab Pico",
      "body": "<color=#3FD0E6>◆ Tempoh</color><pos=9.5em>Sehingga 21 Jan 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Kadar Naik</color><pos=9.5em>50% Robot Arnab Pico apabila dapat Mitos\n<color=#3FD0E6>◆ Mata Kumpulan</color><pos=9.5em>1 setiap Seruan · 300 = Robot Arnab Pico\n<color=#3FD0E6>◆ Selepas tamat</color><pos=9.5em>Kemudian: Seruan Juruterbang"
+    }
+   ]
+  },
+  {
+   "id": "winter_2026",
+   "kind": "event",
+   "date": "2026-12-17",
+   "start": "2026-12-17T09:00:00+09:00",
+   "end": "2026-12-31T09:00:00+09:00",
+   "img": "img/winter_2026.jpg",
+   "link": "",
+   "pin": false,
+   "tr": [
+    {
+     "lang": "ko",
+     "title": "겨울 축제",
+     "body": "<color=#3FD0E6>◆ 기간</color><pos=6.0em>2026년 12월 31일 00:00 (UTC+0) 까지\n<color=#3FD0E6>◆ 출석</color><pos=6.0em>7일째 크리스탈 500 ㆍ 10일째 전투기 소환권 1\n<color=#3FD0E6>◆ 상점</color><pos=6.0em>전투기 소환권 ×5 ㆍ 조종사 소환권 ×5"
+    },
+    {
+     "lang": "en",
+     "title": "Winter Festival",
+     "body": "<color=#3FD0E6>◆ Period</color><pos=6.6em>Until Dec 31, 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Check-in</color><pos=6.6em>Day 7 Crystal 500 · Day 10 Fighter Summon Ticket 1\n<color=#3FD0E6>◆ Shop</color><pos=6.6em>Fighter Summon Ticket ×5 · Pilot Summon Ticket ×5"
+    },
+    {
+     "lang": "ja",
+     "title": "冬の祭典",
+     "body": "<color=#3FD0E6>◆ 期間</color><pos=10.1em>2026年12月31日 00:00 (UTC+0) まで\n<color=#3FD0E6>◆ ログインボーナス</color><pos=10.1em>7日目 クリスタル 500・10日目 戦闘機召喚券 1\n<color=#3FD0E6>◆ ショップ</color><pos=10.1em>戦闘機召喚券 ×5・パイロット召喚券 ×5"
+    },
+    {
+     "lang": "zh-Hans",
+     "title": "冬日庆典",
+     "body": "<color=#3FD0E6>◆ 时间</color><pos=5.6em>至2026年12月31日 00:00 (UTC+0)\n<color=#3FD0E6>◆ 签到</color><pos=5.6em>第7天 水晶 500 · 第10天 战机召唤券 1\n<color=#3FD0E6>◆ 商店</color><pos=5.6em>战机召唤券 ×5 · 飞行员召唤券 ×5"
+    },
+    {
+     "lang": "zh-Hant",
+     "title": "冬日慶典",
+     "body": "<color=#3FD0E6>◆ 時間</color><pos=5.6em>至2026年12月31日 00:00 (UTC+0)\n<color=#3FD0E6>◆ 簽到</color><pos=5.6em>第7天 水晶 500 · 第10天 戰機召喚券 1\n<color=#3FD0E6>◆ 商店</color><pos=5.6em>戰機召喚券 ×5 · 飛行員召喚券 ×5"
+    },
+    {
+     "lang": "de",
+     "title": "Winterfest",
+     "body": "<color=#3FD0E6>◆ Zeitraum</color><pos=8.6em>Bis zum 31. Dez. 2026, 00:00 (UTC+0)\n<color=#3FD0E6>◆ Login-Bonus</color><pos=8.6em>Tag 7 Kristall 500 · Tag 10 Jäger-Ticket 1\n<color=#3FD0E6>◆ Shop</color><pos=8.6em>Jäger-Ticket ×5 · Piloten-Ticket ×5"
+    },
+    {
+     "lang": "fr",
+     "title": "Festival d'hiver",
+     "body": "<color=#3FD0E6>◆ Période</color><pos=9.5em>Jusqu'au 31 déc. 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Connexion</color><pos=9.5em>Jour 7 Cristal 500 · Jour 10 Ticket d'invocation de chasseur 1\n<color=#3FD0E6>◆ Boutique</color><pos=9.5em>Ticket d'invocation de chasseur ×5 · Ticket d'invocation de pilote ×5"
+    },
+    {
+     "lang": "es-419",
+     "title": "Festival de invierno",
+     "body": "<color=#3FD0E6>◆ Periodo</color><pos=10.2em>Hasta el 31 dic 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Asistencia</color><pos=10.2em>Día 7 Cristal 500 · Día 10 Boleto de invocación de caza 1\n<color=#3FD0E6>◆ Tienda</color><pos=10.2em>Boleto de invocación de caza ×5 · Boleto de invocación de piloto ×5"
+    },
+    {
+     "lang": "pt-BR",
+     "title": "Festival de Inverno",
+     "body": "<color=#3FD0E6>◆ Período</color><pos=11.3em>Até 31 dez. 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Presença</color><pos=11.3em>Dia 7 Cristal 500 · Dia 10 Bilhete de invocação de caça 1\n<color=#3FD0E6>◆ Loja</color><pos=11.3em>Bilhete de invocação de caça ×5 · Bilhete de invocação de piloto ×5"
+    },
+    {
+     "lang": "ru",
+     "title": "Зимний фестиваль",
+     "body": "<color=#3FD0E6>◆ Период</color><pos=11.5em>До 31 дек. 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Вход</color><pos=11.5em>День 7 Кристалл 500 · День 10 Билет призыва истребителя 1\n<color=#3FD0E6>◆ Магазин</color><pos=11.5em>Билет призыва истребителя ×5 · Билет призыва пилота ×5"
+    },
+    {
+     "lang": "id",
+     "title": "Festival Musim Dingin",
+     "body": "<color=#3FD0E6>◆ Periode</color><pos=9.9em>Hingga 31 Des 2026 00.00 (UTC+0)\n<color=#3FD0E6>◆ Absen</color><pos=9.9em>Hari ke-7 Kristal 500 · Hari ke-10 Tiket Panggil Jet Tempur 1\n<color=#3FD0E6>◆ Toko</color><pos=9.9em>Tiket Panggil Jet Tempur ×5 · Tiket Panggil Pilot ×5"
+    },
+    {
+     "lang": "th",
+     "title": "เทศกาล​ฤดู​หนาว",
+     "body": "<color=#3FD0E6>◆ ระยะเวลา</color><pos=6.1em>จนถึง 31 ธ.ค. 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ เช็กอิน</color><pos=6.1em>วัน​ที่ 7 คริสตัล 500 · วัน​ที่ 10 ตั๋ว​อัญเชิญ​เครื่องบินรบ 1\n<color=#3FD0E6>◆ ร้านค้า</color><pos=6.1em>ตั๋ว​อัญเชิญ​เครื่องบินรบ ×5 · ตั๋ว​อัญเชิญ​นักบิน ×5"
+    },
+    {
+     "lang": "tr",
+     "title": "Kış Festivali",
+     "body": "<color=#3FD0E6>◆ Süre</color><pos=8.7em>31 Ara 2026 00:00 (UTC+0) tarihine kadar\n<color=#3FD0E6>◆ Giriş Ödülü</color><pos=8.7em>Gün 7 Kristal 500 · Gün 10 Savaş Uçağı Çağırma Bileti 1\n<color=#3FD0E6>◆ Mağaza</color><pos=8.7em>Savaş Uçağı Çağırma Bileti ×5 · Pilot Çağırma Bileti ×5"
+    },
+    {
+     "lang": "it",
+     "title": "Festival d'inverno",
+     "body": "<color=#3FD0E6>◆ Periodo</color><pos=12.1em>Fino al 31 dic 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Accesso giornaliero</color><pos=12.1em>Giorno 7 Cristallo 500 · Giorno 10 Biglietto evocazione caccia 1\n<color=#3FD0E6>◆ Negozio</color><pos=12.1em>Biglietto evocazione caccia ×5 · Biglietto evocazione pilota ×5"
+    },
+    {
+     "lang": "ar",
+     "title": "مهرجان الشتاء",
+     "body": "<color=#3FD0E6>◆ الفترة</color><pos=9.6em>حتى 31 ديسمبر 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ تسجيل الحضور</color><pos=9.6em>اليوم 7 كريستال 500 · اليوم 10 تذكرة استدعاء المقاتلة 1\n<color=#3FD0E6>◆ المتجر</color><pos=9.6em>تذكرة استدعاء المقاتلة ×5 · تذكرة استدعاء الطيار ×5"
+    },
+    {
+     "lang": "fil",
+     "title": "Pista ng Taglamig",
+     "body": "<color=#3FD0E6>◆ Panahon</color><pos=12.9em>Hanggang Dis 31, 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Pagdalo</color><pos=12.9em>Araw 7 Kristal 500 · Araw 10 Tiket ng Pagtawag ng Manlalaban 1\n<color=#3FD0E6>◆ Tindahan</color><pos=12.9em>Tiket ng Pagtawag ng Manlalaban ×5 · Tiket ng Pagtawag ng Piloto ×5"
+    },
+    {
+     "lang": "ms",
+     "title": "Pesta Musim Sejuk",
+     "body": "<color=#3FD0E6>◆ Tempoh</color><pos=9.5em>Sehingga 31 Dis 2026 00:00 (UTC+0)\n<color=#3FD0E6>◆ Hadir</color><pos=9.5em>Hari 7 Kristal 500 · Hari 10 Tiket Seruan Jet Pejuang 1\n<color=#3FD0E6>◆ Kedai</color><pos=9.5em>Tiket Seruan Jet Pejuang ×5 · Tiket Seruan Juruterbang ×5"
+    }
+   ]
+  },
+  {
+   "id": "newyear_2027",
+   "kind": "event",
+   "date": "2026-12-31",
+   "start": "2026-12-31T09:00:00+09:00",
+   "end": "2027-01-14T09:00:00+09:00",
+   "img": "img/newyear_2027.jpg",
+   "link": "",
+   "pin": false,
+   "tr": [
+    {
+     "lang": "ko",
+     "title": "새해 출격",
+     "body": "<color=#3FD0E6>◆ 기간</color><pos=6.0em>2027년 1월 14일 00:00 (UTC+0) 까지\n<color=#3FD0E6>◆ 출석</color><pos=6.0em>7일째 크리스탈 500 ㆍ 10일째 전투기 소환권 1\n<color=#3FD0E6>◆ 상점</color><pos=6.0em>전투기 소환권 ×5 ㆍ 조종사 소환권 ×5"
+    },
+    {
+     "lang": "en",
+     "title": "New Year Sortie",
+     "body": "<color=#3FD0E6>◆ Period</color><pos=6.6em>Until Jan 14, 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Check-in</color><pos=6.6em>Day 7 Crystal 500 · Day 10 Fighter Summon Ticket 1\n<color=#3FD0E6>◆ Shop</color><pos=6.6em>Fighter Summon Ticket ×5 · Pilot Summon Ticket ×5"
+    },
+    {
+     "lang": "ja",
+     "title": "新年出撃",
+     "body": "<color=#3FD0E6>◆ 期間</color><pos=10.1em>2027年1月14日 00:00 (UTC+0) まで\n<color=#3FD0E6>◆ ログインボーナス</color><pos=10.1em>7日目 クリスタル 500・10日目 戦闘機召喚券 1\n<color=#3FD0E6>◆ ショップ</color><pos=10.1em>戦闘機召喚券 ×5・パイロット召喚券 ×5"
+    },
+    {
+     "lang": "zh-Hans",
+     "title": "新年出击",
+     "body": "<color=#3FD0E6>◆ 时间</color><pos=5.6em>至2027年1月14日 00:00 (UTC+0)\n<color=#3FD0E6>◆ 签到</color><pos=5.6em>第7天 水晶 500 · 第10天 战机召唤券 1\n<color=#3FD0E6>◆ 商店</color><pos=5.6em>战机召唤券 ×5 · 飞行员召唤券 ×5"
+    },
+    {
+     "lang": "zh-Hant",
+     "title": "新年出擊",
+     "body": "<color=#3FD0E6>◆ 時間</color><pos=5.6em>至2027年1月14日 00:00 (UTC+0)\n<color=#3FD0E6>◆ 簽到</color><pos=5.6em>第7天 水晶 500 · 第10天 戰機召喚券 1\n<color=#3FD0E6>◆ 商店</color><pos=5.6em>戰機召喚券 ×5 · 飛行員召喚券 ×5"
+    },
+    {
+     "lang": "de",
+     "title": "Neujahrs-Einsatz",
+     "body": "<color=#3FD0E6>◆ Zeitraum</color><pos=8.6em>Bis zum 14. Jan. 2027, 00:00 (UTC+0)\n<color=#3FD0E6>◆ Login-Bonus</color><pos=8.6em>Tag 7 Kristall 500 · Tag 10 Jäger-Ticket 1\n<color=#3FD0E6>◆ Shop</color><pos=8.6em>Jäger-Ticket ×5 · Piloten-Ticket ×5"
+    },
+    {
+     "lang": "fr",
+     "title": "Décollage du Nouvel An",
+     "body": "<color=#3FD0E6>◆ Période</color><pos=9.5em>Jusqu'au 14 janv. 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Connexion</color><pos=9.5em>Jour 7 Cristal 500 · Jour 10 Ticket d'invocation de chasseur 1\n<color=#3FD0E6>◆ Boutique</color><pos=9.5em>Ticket d'invocation de chasseur ×5 · Ticket d'invocation de pilote ×5"
+    },
+    {
+     "lang": "es-419",
+     "title": "Despegue de Año Nuevo",
+     "body": "<color=#3FD0E6>◆ Periodo</color><pos=10.2em>Hasta el 14 ene 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Asistencia</color><pos=10.2em>Día 7 Cristal 500 · Día 10 Boleto de invocación de caza 1\n<color=#3FD0E6>◆ Tienda</color><pos=10.2em>Boleto de invocación de caza ×5 · Boleto de invocación de piloto ×5"
+    },
+    {
+     "lang": "pt-BR",
+     "title": "Decolagem de Ano-Novo",
+     "body": "<color=#3FD0E6>◆ Período</color><pos=11.3em>Até 14 jan. 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Presença</color><pos=11.3em>Dia 7 Cristal 500 · Dia 10 Bilhete de invocação de caça 1\n<color=#3FD0E6>◆ Loja</color><pos=11.3em>Bilhete de invocação de caça ×5 · Bilhete de invocação de piloto ×5"
+    },
+    {
+     "lang": "ru",
+     "title": "Новогодний вылет",
+     "body": "<color=#3FD0E6>◆ Период</color><pos=11.5em>До 14 янв. 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Вход</color><pos=11.5em>День 7 Кристалл 500 · День 10 Билет призыва истребителя 1\n<color=#3FD0E6>◆ Магазин</color><pos=11.5em>Билет призыва истребителя ×5 · Билет призыва пилота ×5"
+    },
+    {
+     "lang": "id",
+     "title": "Keberangkatan Tahun Baru",
+     "body": "<color=#3FD0E6>◆ Periode</color><pos=9.9em>Hingga 14 Jan 2027 00.00 (UTC+0)\n<color=#3FD0E6>◆ Absen</color><pos=9.9em>Hari ke-7 Kristal 500 · Hari ke-10 Tiket Panggil Jet Tempur 1\n<color=#3FD0E6>◆ Toko</color><pos=9.9em>Tiket Panggil Jet Tempur ×5 · Tiket Panggil Pilot ×5"
+    },
+    {
+     "lang": "th",
+     "title": "ออกรบ​ปี​ใหม่",
+     "body": "<color=#3FD0E6>◆ ระยะเวลา</color><pos=6.1em>จนถึง 14 ม.ค. 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ เช็กอิน</color><pos=6.1em>วัน​ที่ 7 คริสตัล 500 · วัน​ที่ 10 ตั๋ว​อัญเชิญ​เครื่องบินรบ 1\n<color=#3FD0E6>◆ ร้านค้า</color><pos=6.1em>ตั๋ว​อัญเชิญ​เครื่องบินรบ ×5 · ตั๋ว​อัญเชิญ​นักบิน ×5"
+    },
+    {
+     "lang": "tr",
+     "title": "Yeni Yıl Kalkışı",
+     "body": "<color=#3FD0E6>◆ Süre</color><pos=8.7em>14 Oca 2027 00:00 (UTC+0) tarihine kadar\n<color=#3FD0E6>◆ Giriş Ödülü</color><pos=8.7em>Gün 7 Kristal 500 · Gün 10 Savaş Uçağı Çağırma Bileti 1\n<color=#3FD0E6>◆ Mağaza</color><pos=8.7em>Savaş Uçağı Çağırma Bileti ×5 · Pilot Çağırma Bileti ×5"
+    },
+    {
+     "lang": "it",
+     "title": "Decollo di Capodanno",
+     "body": "<color=#3FD0E6>◆ Periodo</color><pos=12.1em>Fino al 14 gen 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Accesso giornaliero</color><pos=12.1em>Giorno 7 Cristallo 500 · Giorno 10 Biglietto evocazione caccia 1\n<color=#3FD0E6>◆ Negozio</color><pos=12.1em>Biglietto evocazione caccia ×5 · Biglietto evocazione pilota ×5"
+    },
+    {
+     "lang": "ar",
+     "title": "انطلاق العام الجديد",
+     "body": "<color=#3FD0E6>◆ الفترة</color><pos=9.6em>حتى 14 يناير 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ تسجيل الحضور</color><pos=9.6em>اليوم 7 كريستال 500 · اليوم 10 تذكرة استدعاء المقاتلة 1\n<color=#3FD0E6>◆ المتجر</color><pos=9.6em>تذكرة استدعاء المقاتلة ×5 · تذكرة استدعاء الطيار ×5"
+    },
+    {
+     "lang": "fil",
+     "title": "Paglipad ng Bagong Taon",
+     "body": "<color=#3FD0E6>◆ Panahon</color><pos=12.9em>Hanggang Ene 14, 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Pagdalo</color><pos=12.9em>Araw 7 Kristal 500 · Araw 10 Tiket ng Pagtawag ng Manlalaban 1\n<color=#3FD0E6>◆ Tindahan</color><pos=12.9em>Tiket ng Pagtawag ng Manlalaban ×5 · Tiket ng Pagtawag ng Piloto ×5"
+    },
+    {
+     "lang": "ms",
+     "title": "Berlepas Tahun Baharu",
+     "body": "<color=#3FD0E6>◆ Tempoh</color><pos=9.5em>Sehingga 14 Jan 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Hadir</color><pos=9.5em>Hari 7 Kristal 500 · Hari 10 Tiket Seruan Jet Pejuang 1\n<color=#3FD0E6>◆ Kedai</color><pos=9.5em>Tiket Seruan Jet Pejuang ×5 · Tiket Seruan Juruterbang ×5"
+    }
+   ]
+  },
+  {
+   "id": "pickup_quiver_2026",
+   "kind": "event",
+   "date": "2026-12-31",
+   "start": "2026-12-31T09:00:00+09:00",
+   "end": "2027-01-21T09:00:00+09:00",
+   "img": "img/pickup_quiver_2026.jpg",
+   "link": "",
+   "pin": false,
+   "tr": [
+    {
+     "lang": "ko",
+     "title": "특별 전투기 소환: 퀴버",
+     "body": "<color=#3FD0E6>◆ 기간</color><pos=6.0em>2027년 1월 21일 00:00 (UTC+0) 까지\n<color=#3FD0E6>◆ 확률업</color><pos=6.0em>신화 획득 시 50% 퀴버\n<color=#3FD0E6>◆ 마일리지</color><pos=6.0em>소환 1회 1개 ㆍ 300개 = 퀴버 교환"
+    },
+    {
+     "lang": "en",
+     "title": "Rate Up: Quiver",
+     "body": "<color=#3FD0E6>◆ Period</color><pos=6.6em>Until Jan 21, 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate Up</color><pos=6.6em>50% Quiver on Mythic\n<color=#3FD0E6>◆ Mileage</color><pos=6.6em>1 per summon · 300 = Quiver"
+    },
+    {
+     "lang": "ja",
+     "title": "特別召喚: クィヴァー",
+     "body": "<color=#3FD0E6>◆ 期間</color><pos=8.1em>2027年1月21日 00:00 (UTC+0) まで\n<color=#3FD0E6>◆ ピックアップ</color><pos=8.1em>ミシック獲得時 50% クィヴァー\n<color=#3FD0E6>◆ マイレージ</color><pos=8.1em>召喚1回で1個・300個 = クィヴァーと交換"
+    },
+    {
+     "lang": "zh-Hans",
+     "title": "特别召唤：箭袋",
+     "body": "<color=#3FD0E6>◆ 时间</color><pos=5.6em>至2027年1月21日 00:00 (UTC+0)\n<color=#3FD0E6>◆ UP目标</color><pos=5.6em>获得神话时 50% 箭袋\n<color=#3FD0E6>◆ 积分</color><pos=5.6em>每次召唤1个 · 300个 = 兑换箭袋"
+    },
+    {
+     "lang": "zh-Hant",
+     "title": "特別召喚：箭袋",
+     "body": "<color=#3FD0E6>◆ 時間</color><pos=5.6em>至2027年1月21日 00:00 (UTC+0)\n<color=#3FD0E6>◆ 機率UP</color><pos=5.6em>獲得神話時 50% 箭袋\n<color=#3FD0E6>◆ 里程</color><pos=5.6em>每次召喚1個 · 300個 = 兌換箭袋"
+    },
+    {
+     "lang": "de",
+     "title": "Rate-Up: Quiver",
+     "body": "<color=#3FD0E6>◆ Zeitraum</color><pos=7.2em>Bis zum 21. Jan. 2027, 00:00 (UTC+0)\n<color=#3FD0E6>◆ Rate-Up</color><pos=7.2em>Bei Mythisch: 50 % Quiver\n<color=#3FD0E6>◆ Meilen</color><pos=7.2em>1 pro Beschwörung · 300 = Quiver"
+    },
+    {
+     "lang": "fr",
+     "title": "Invocation spéciale : Quiver",
+     "body": "<color=#3FD0E6>◆ Période</color><pos=9.5em>Jusqu'au 21 janv. 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Taux augmenté</color><pos=9.5em>Mythique obtenu : 50 % Quiver\n<color=#3FD0E6>◆ Jetons</color><pos=9.5em>1 par invocation · 300 = Quiver"
+    },
+    {
+     "lang": "es-419",
+     "title": "Invocación especial: Quiver",
+     "body": "<color=#3FD0E6>◆ Periodo</color><pos=10.2em>Hasta el 21 ene 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Prob. aumentada</color><pos=10.2em>50% Quiver al obtener Mítico\n<color=#3FD0E6>◆ Millaje</color><pos=10.2em>1 por invocación · 300 = Quiver"
+    },
+    {
+     "lang": "pt-BR",
+     "title": "Invocação especial: Quiver",
+     "body": "<color=#3FD0E6>◆ Período</color><pos=11.3em>Até 21 jan. 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Chance aumentada</color><pos=11.3em>50% Quiver ao obter Mítico\n<color=#3FD0E6>◆ Milhagem</color><pos=11.3em>1 por invocação · 300 = Quiver"
+    },
+    {
+     "lang": "ru",
+     "title": "Особый призыв: Квивер",
+     "body": "<color=#3FD0E6>◆ Период</color><pos=11.5em>До 21 янв. 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Повышенный шанс</color><pos=11.5em>Мифический: 50% Квивер\n<color=#3FD0E6>◆ Очки призыва</color><pos=11.5em>1 за призыв · 300 = Квивер"
+    },
+    {
+     "lang": "id",
+     "title": "Rate Up: Quiver",
+     "body": "<color=#3FD0E6>◆ Periode</color><pos=9.9em>Hingga 21 Jan 2027 00.00 (UTC+0)\n<color=#3FD0E6>◆ Rate Up</color><pos=9.9em>50% Quiver saat dapat Mitis\n<color=#3FD0E6>◆ Mileage</color><pos=9.9em>1 per Panggil · 300 = Quiver"
+    },
+    {
+     "lang": "th",
+     "title": "อัญเชิญเครื่องบินรบพิเศษ: ควิเวอร์",
+     "body": "<color=#3FD0E6>◆ ระยะเวลา</color><pos=6.1em>จนถึง 21 ม.ค. 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ เรทอัป</color><pos=6.1em>50% ควิเวอร์ เมื่อได้มิธิก\n<color=#3FD0E6>◆ ไมล์</color><pos=6.1em>อัญเชิญ 1 ครั้ง ได้ 1 · 300 = ควิเวอร์"
+    },
+    {
+     "lang": "tr",
+     "title": "Özel Çağırma: Quiver",
+     "body": "<color=#3FD0E6>◆ Süre</color><pos=8.7em>21 Oca 2027 00:00 (UTC+0) tarihine kadar\n<color=#3FD0E6>◆ Oran artışı</color><pos=8.7em>Mitik çıkınca %50 Quiver\n<color=#3FD0E6>◆ Mil</color><pos=8.7em>Çağırma başına 1 · 300 = Quiver"
+    },
+    {
+     "lang": "it",
+     "title": "Evocazione speciale: Quiver",
+     "body": "<color=#3FD0E6>◆ Periodo</color><pos=9.9em>Fino al 21 gen 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Prob. aumentata</color><pos=9.9em>50% Quiver con un Mitico\n<color=#3FD0E6>◆ Punti mileage</color><pos=9.9em>1 per evocazione · 300 = Quiver"
+    },
+    {
+     "lang": "ar",
+     "title": "استدعاء المقاتلات الخاص: كويفر",
+     "body": "<color=#3FD0E6>◆ الفترة</color><pos=9.6em>حتى 21 يناير 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ زيادة الاحتمال</color><pos=9.6em>50% كويفر عند الحصول على خرافي\n<color=#3FD0E6>◆ الأميال</color><pos=9.6em>1 لكل استدعاء · 300 = كويفر"
+    },
+    {
+     "lang": "fil",
+     "title": "Espesyal na Pagtawag: Quiver",
+     "body": "<color=#3FD0E6>◆ Panahon</color><pos=12.9em>Hanggang Ene 21, 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Mas Mataas na Tsansa</color><pos=12.9em>50% Quiver kapag nakakuha ng Mitiko\n<color=#3FD0E6>◆ Ipon</color><pos=12.9em>1 bawat Pagtawag · 300 = Quiver"
+    },
+    {
+     "lang": "ms",
+     "title": "Kadar Naik: Quiver",
+     "body": "<color=#3FD0E6>◆ Tempoh</color><pos=9.5em>Sehingga 21 Jan 2027 00:00 (UTC+0)\n<color=#3FD0E6>◆ Kadar Naik</color><pos=9.5em>50% Quiver apabila dapat Mitos\n<color=#3FD0E6>◆ Mata Kumpulan</color><pos=9.5em>1 setiap Seruan · 300 = Quiver"
     }
    ]
   }
