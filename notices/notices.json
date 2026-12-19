@@ -2,6 +2,43 @@
  "v": 1,
  "items": [
   {
+   "id": "thanks_prelaunch_1219",
+   "kind": "notice",
+   "date": "2026-12-19",
+   "start": "2026-12-19T00:26:00Z",
+   "end": "2027-01-02T00:26:00Z",
+   "img": "",
+   "link": "",
+   "pin": true,
+   "tr": [
+    {
+     "lang": "ko",
+     "title": "정식 오픈 전 마지막 업데이트 안내",
+     "body": "안녕하세요, Ace in the Void 입니다.\n그동안 게임을 플레이해 주시고 소중한 의견을 보내 주신 모든 분께 진심으로 감사드립니다.\n이번 업데이트는 정식 오픈 전 마지막 업데이트입니다. 여러분 덕분에 정식 오픈 준비를 모두 마쳤습니다.\n\n[이번 업데이트]\n- 초반 진행 순서와 안내를 다듬었습니다\n- 적이 화면 안에서 갑자기 나타나지 않게 고쳤습니다\n- 1~5장에서는 위에서 떨어지는 공격이 나오지 않습니다\n- 새 기능이 열릴 때 알림을 크게 보여 드립니다\n- 방랑 상인 상품 그림을 새로 넣었습니다\n- 여러 화면의 글자 잘림과 표시 오류를 고쳤습니다\n- 중국어 글꼴과 번역을 개선했습니다\n\n[감사 보상]\n- 보상: 블루 다이아 1,000ㆍ전투기 소환권 5ㆍ조종사 소환권 5ㆍ개조 키트 500ㆍ비행 기록 50\n- 기간: 2026-12-19 00:26 ~ 2027-01-02 00:26 (UTC)\n- 받는 곳: 우편함\n- 기간 안에 접속하신 모든 분께 드립니다. 기간이 지나면 받을 수 없습니다.\n\n정식 오픈 소식은 공지와 디스코드에서 알려 드리겠습니다.\n앞으로도 더 좋은 게임으로 보답하겠습니다. 감사합니다."
+    },
+    {
+     "lang": "en",
+     "title": "The Last Update Before Official Launch",
+     "body": "Hello, this is Ace in the Void.\nThank you so much to everyone who has played the game and shared valuable feedback with us.\nThis is our last update before the official launch. Thanks to all of you, we are now ready for the official launch.\n\n[What's new]\n- Polished the early-game flow and guidance\n- Enemies no longer pop in suddenly inside the screen\n- Falling attacks no longer appear in Chapters 1-5\n- New features now show a larger unlock notice\n- Added new art for Wandering Merchant items\n- Fixed text clipping and display issues on several screens\n- Improved Chinese fonts and translations\n\n[Thank-You Gift]\n- Gift: 1,000 Blue Diamonds · 5 Fighter Summon Tickets · 5 Pilot Summon Tickets · 500 Mod Kits · 50 Flight Logs\n- Period: 2026-12-19 00:26 ~ 2027-01-02 00:26 (UTC)\n- Where: Mailbox\n- Everyone who logs in during the period will receive it. It cannot be claimed after the period ends.\n\nWe will share news about the official launch through notices and Discord.\nWe will keep working hard to make the game even better. Thank you!"
+    },
+    {
+     "lang": "fil",
+     "title": "Ang Huling Update Bago ang Opisyal na Paglulunsad",
+     "body": "Kumusta, ito ang Ace in the Void.\nTaos-puso kaming nagpapasalamat sa lahat ng naglaro at nagbahagi ng mahahalagang puna.\nIto na ang huling update bago ang opisyal na paglulunsad. Dahil sa inyo, handa na kami para sa opisyal na paglulunsad.\n\n[Mga bago]\n- Pinahusay ang daloy at gabay sa simula ng laro\n- Hindi na biglang lumilitaw ang mga kalaban sa loob ng screen\n- Wala nang bumabagsak na atake sa Kabanata 1-5\n- Mas malaki na ang abiso kapag may bagong bukas na feature\n- Bagong larawan ng mga item ng Gumagalang Mangangalakal\n- Inayos ang naputol na teksto at mga problema sa display sa ilang screen\n- Pinahusay ang mga font at salin sa Chinese\n\n[Regalo ng Pasasalamat]\n- Regalo: 1,000 Asul na Diyamante · 5 Tiket ng Pagtawag ng Manlalaban · 5 Tiket ng Pagtawag ng Piloto · 500 Piyesang Pambago · 50 Talaan ng Paglipad\n- Panahon: 2026-12-19 00:26 ~ 2027-01-02 00:26 (UTC)\n- Saan: Kahon ng Sulat\n- Matatanggap ito ng lahat ng magla-log in sa panahong ito. Hindi na ito makukuha pagkatapos ng panahon.\n\nIbabalita namin ang opisyal na paglulunsad sa mga anunsyo at sa Discord.\nPatuloy naming pagbubutihin ang laro. Maraming salamat po!"
+    },
+    {
+     "lang": "ms",
+     "title": "Kemas Kini Terakhir Sebelum Pelancaran Rasmi",
+     "body": "Hai, ini Ace in the Void.\nTerima kasih banyak kepada semua yang telah bermain dan berkongsi maklum balas yang berharga.\nIni ialah kemas kini terakhir sebelum pelancaran rasmi. Terima kasih kepada anda semua, kami kini bersedia untuk pelancaran rasmi.\n\n[Apa yang baharu]\n- Aliran dan panduan awal permainan diperhalusi\n- Musuh tidak lagi muncul secara tiba-tiba di dalam skrin\n- Serangan jatuh dari atas tidak lagi muncul dalam Bab 1-5\n- Notis yang lebih besar apabila ciri baharu dibuka\n- Gambar baharu untuk barangan Pedagang Pengembara\n- Membaiki teks terpotong dan masalah paparan pada beberapa skrin\n- Fon dan terjemahan Cina dipertingkatkan\n\n[Hadiah Penghargaan]\n- Hadiah: 1,000 Berlian Biru · 5 Tiket Seruan Jet Pejuang · 5 Tiket Seruan Juruterbang · 500 Kit Ubah Suai · 50 Log Penerbangan\n- Tempoh: 2026-12-19 00:26 ~ 2027-01-02 00:26 (UTC)\n- Di mana: Peti Mel\n- Semua yang log masuk dalam tempoh ini akan menerimanya. Hadiah tidak boleh dituntut selepas tempoh tamat.\n\nKami akan berkongsi berita pelancaran rasmi melalui notis dan Discord.\nKami akan terus berusaha menjadikan permainan ini lebih baik. Terima kasih!"
+    },
+    {
+     "lang": "zh-Hans",
+     "title": "正式上线前的最后一次更新",
+     "body": "您好，这里是 Ace in the Void。\n衷心感谢所有游玩本游戏并给我们宝贵意见的玩家。\n本次更新是正式上线前的最后一次更新。多亏了大家，我们已经做好了正式上线的准备。\n\n【本次更新】\n- 优化了游戏前期的流程与引导\n- 敌人不会再在画面内突然出现\n- 第1~5章不再出现从上方落下的攻击\n- 新功能开启时会显示更大的提示\n- 新增流浪商人商品图片\n- 修复了多个画面的文字截断与显示问题\n- 优化了中文字体与翻译\n\n【感谢奖励】\n- 奖励：蓝钻 1,000、战机召唤券 5、飞行员召唤券 5、改造套件 500、飞行记录 50\n- 期间：2026-12-19 00:26 ~ 2027-01-02 00:26（UTC）\n- 领取位置：邮箱\n- 期间内登录的所有玩家均可领取。期间结束后将无法领取。\n\n正式上线的消息将通过公告和 Discord 告知大家。\n我们会继续努力，把游戏做得更好。谢谢！"
+    }
+   ]
+  },
+  {
    "id": "softlaunch_2026",
    "kind": "notice",
    "date": "2026-12-15",
